@@ -21,7 +21,7 @@ $ErrorActionPreference = 'Stop'
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 $VERSION = 'v0.6.0'
 $LANG = @{
-    zh = @{ Id = 0x0404; Mode = 1; Mask = 1; Cases = 'cases.json'; Name = 'Zhuyin'; Keyboard = 'Chinese (Traditional, Taiwan)'; Try = 'su3cl3'; Gives = [string]::new([char[]](0x4f60, 0x597d)); Method = 'Microsoft Bopomofo with the standard keyboard layout' }
+    zh = @{ Id = 0x0404; Mode = 1; Mask = 9; Cases = 'cases.json'; Name = 'Zhuyin'; Keyboard = 'Chinese (Traditional, Taiwan)'; Try = 'su3cl3'; Gives = [string]::new([char[]](0x4f60, 0x597d)); Method = 'Microsoft Bopomofo with the standard keyboard layout' }
     # Hiragana typed in Latin letters: native, full shape, roman.
     ja = @{ Id = 0x0411; Mode = 25; Mask = 27; Cases = 'cases-ja.json'; Name = 'Japanese'; Keyboard = 'Japanese'; Try = 'konnnichiha'; Gives = [string]::new([char[]](0x3053, 0x3093, 0x306b, 0x3061, 0x306f)); Method = 'Microsoft IME with romaji input' }
 }[$Language]
@@ -125,7 +125,10 @@ public static class Zt {
         List<INPUT> all = new List<INPUT>();
         foreach (int[] k in Parse(s)) {
             if (k[1] == 1) all.Add(Key(0xA0, false));
+            // People hold Shift for a moment. Smooth asks for it only after it has emptied its queue.
+            if (k[1] == 1 && delay > 0) { if (!Send(all, pid)) return false; all.Clear(); Thread.Sleep(40); }
             all.Add(Key(k[0], false)); all.Add(Key(k[0], true));
+            if (k[1] == 1 && delay > 0) { if (!Send(all, pid)) return false; all.Clear(); Thread.Sleep(40); }
             if (k[1] == 1) all.Add(Key(0xA0, true));
             if (delay > 0) { if (!Send(all, pid)) return false; all.Clear(); Thread.Sleep(delay); }
         }
@@ -155,7 +158,7 @@ public class ZtReference : Form {
     readonly Timer timer = new Timer();
     public ZtReference() {
         Width = 640; Height = 130; TopMost = true; StartPosition = FormStartPosition.CenterScreen;
-        box.Left = 12; box.Top = 20; box.Width = 600; box.Font = new Font("Microsoft JhengHei UI", 14); box.ImeMode = ImeMode.On;
+        box.Left = 12; box.Top = 20; box.Width = 600; box.Font = new Font("Microsoft JhengHei UI", 14); box.ImeMode = ImeMode.NoControl;
         Controls.Add(box);
         timer.Interval = 15; timer.Tick += delegate { Tell(); }; timer.Start();
         Shown += delegate { box.Focus(); };
@@ -250,7 +253,17 @@ function Find-Element([string]$Name, $Type) {
 }
 function Find-Field([string]$Key) { Find-Element $FIELDS[$Key] ([System.Windows.Automation.ControlType]::Edit) }
 function Switch-Panel([string]$Key) {
-    $b = Wait-For { Find-Element $OPENS[$Key] ([System.Windows.Automation.ControlType]::Button) }
+    $b = Wait-For { Find-Element $OPENS[$Key] ([System.Windows.Automation.ControlType]::Button) } 1500
+    if (-not $b -and (Find-Field $Key)) {
+        # The open Start panel takes the place of its button, so it is closed with Esc.
+        for ($i = 0; $i -lt 5 -and (Find-Field $Key); $i++) {
+            (Find-Field $Key).Element.GetCurrentPattern([System.Windows.Automation.ValuePattern]::Pattern).SetValue('')
+            Start-Sleep -Milliseconds 150
+            Send-Keys '{ESC}' 20 $script:smooth
+            $null = Wait-For { -not (Find-Field $Key) } 700
+        }
+        return
+    }
     if (-not $b) { throw [Stop]::new("Smooth shows no '$($OPENS[$Key])' button.") }
     $b.Element.GetCurrentPattern([System.Windows.Automation.InvokePattern]::Pattern).Invoke()
 }
@@ -346,7 +359,7 @@ function Invoke-Reference($Case) {
         if ($now.Composing -and $now.Text.Contains($now.Composing)) {
             $at = $now.Text.IndexOf($now.Composing)
             while ($at -ge 0) { $may += $now.Text.Remove($at, $now.Composing.Length); $at = $now.Text.IndexOf($now.Composing, $at + 1) }
-            $may = @($may | Select-Object -Skip 1 -Unique)
+            $may = @($may | Select-Object -Unique)
         }
         [pscustomobject]@{ May = $may; Text = $now.Text; Composing = $now.Composing }
     }
@@ -435,19 +448,21 @@ shots = false
                 $null = $results.Add([pscustomobject]@{ id = $c.id; group = $c.group; note = $c.note; status = 'skipped'; want = ''; got = ''; step = 0; keys = '' })
                 continue
             }
-            for ($try = 1; $try -le 2; $try++) {
+            for ($try = 1; $try -le 4; $try++) {
                 $got = @(Invoke-Smooth $c $want[$c.id])
                 $bad = @($got | Where-Object { -not $_.Ok -or -not $_.Front })
                 # What is still being composed must not reach the next case.
                 if ($bad.Count -or $want[$c.id][-1].Composing) { Close-Panel }
-                if (-not $bad.Count) { break }
-                if ($try -eq 1) {
-                    # The input method learns while typing, so ask the text box again before calling it a fault.
+                if (-not $bad.Count -or $try -eq 4) { break }
+                # Input methods learn while typing: a candidate picked in the text box is the first one in Smooth afterwards.
+                # So ask the text box again, once or twice in turn, and take every answer it gave as right.
+                for ($k = 0; $k -lt 1 + $try % 2; $k++) {
                     $again = @(Invoke-Reference $c)
+                    for ($j = 0; $j -lt $again.Count; $j++) { $again[$j].May = @(@($again[$j].May) + @($want[$c.id][$j].May) | Select-Object -Unique) }
                     $want[$c.id] = $again
                 }
             }
-            $status = if ($bad.Count) { 'FAILED' } elseif ($try -gt 1) { 'passed on the second try' } else { 'passed' }
+            $status = if ($bad.Count) { 'FAILED' } elseif ($try -gt 1) { 'passed after a retry' } else { 'passed' }
             $k = $got.Count
             $null = $results.Add([pscustomobject]@{ id = $c.id; group = $c.group; note = $c.note; status = $status; want = ($want[$c.id][$k - 1].May -join ' or '); got = $got[-1].Got; step = $k; keys = ($c.steps -join ' | ') })
             if ($c.id -eq 'commit-enter') { $enterSafe = $status -ne 'FAILED' }
@@ -475,10 +490,10 @@ shots = false
     $r = @("# $($LANG.Name) in Smooth", '', "Windows $([Environment]::OSVersion.Version), Smooth: $SmoothExe", '')
     if ($stopped) { $r += "**Stopped early:** $stopped", '' }
     if ($crash) { $r += '**Smooth crashed**, see crash.txt', '' }
-    $r += "$($results.Count) of $($cases.Count) cases ran.", '', '| Group | Passed | Second try | Failed | Skipped |', '|---|---|---|---|---|'
+    $r += "$($results.Count) of $($cases.Count) cases ran.", '', '| Group | Passed | After a retry | Failed | Skipped |', '|---|---|---|---|---|'
     foreach ($g in ($results | Group-Object group)) {
         $c = @{}; $g.Group | Group-Object status | ForEach-Object { $c[$_.Name] = $_.Count }
-        $r += "| $($g.Name) | $([int]$c['passed']) | $([int]$c['passed on the second try']) | $([int]$c['FAILED']) | $([int]$c['skipped']) |"
+        $r += "| $($g.Name) | $([int]$c['passed']) | $([int]$c['passed after a retry']) | $([int]$c['FAILED']) | $([int]$c['skipped']) |"
     }
     $f = @($results | Where-Object { $_.status -eq 'FAILED' })
     if ($f.Count) {

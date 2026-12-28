@@ -3,8 +3,9 @@ name: typing-test
 on:
   push:
     branches: [typing-test]
+# Write, only to keep the results on a branch of their own.
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: typing-test
   cancel-in-progress: true
@@ -60,3 +61,12 @@ jobs:
         with:
           name: results-${{ matrix.lang }}
           path: ${{ runner.temp }}/results
+      - name: Keep the results
+        if: always()
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/results" && git init -q -b r && git config user.name typing-test && git config user.email actions@github.com
+          git add -A && git commit -qm "${{ matrix.lang }} ${{ github.sha }}"
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/${{ github.repository }}" "r:typing-results-${{ matrix.lang }}"
