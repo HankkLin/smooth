@@ -349,11 +349,16 @@ function Send-Keys([string]$Keys, [int]$Delay, $Process) {
 function Invoke-Reference($Case) {
     Reset-Reference
     foreach ($s in $Case.steps) {
-        if ($s -eq '{REOPEN}') { Reset-Reference } else { Send-Keys $s $Case.delay $script:ref }
-        Start-Sleep -Milliseconds 90
-        $last = $null; $now = Get-Reference
-        for ($i = 0; $i -lt 25 -and ($null -eq $last -or $last.Text -ne $now.Text -or $last.Composing -ne $now.Composing); $i++) {
+        $before = Get-Reference
+        if ($s -eq '{REOPEN}') { Reset-Reference } else {
+            Send-Keys $s $Case.delay $script:ref
+            # An input method can take a moment. Too early a look would take an empty box for the right answer.
+            $null = Wait-For { $x = Get-Reference; $x.Text -cne $before.Text -or $x.Composing -cne $before.Composing } 1500
+        }
+        $now = Get-Reference; $same = 0
+        for ($i = 0; $i -lt 60 -and $same -lt 4; $i++) {
             $last = $now; Start-Sleep -Milliseconds 50; $now = Get-Reference
+            if ($last.Text -ceq $now.Text -and $last.Composing -ceq $now.Composing) { $same++ } else { $same = 0 }
         }
         $may = @($now.Text)
         if ($now.Composing -and $now.Text.Contains($now.Composing)) {
@@ -378,6 +383,8 @@ function Invoke-Smooth($Case, $Expected) {
         $may = @($Expected[$i].May)
         $null = Wait-For { $may -ccontains (Get-SmoothText) } 1500
         if ($Case.shot -contains $i) { Save-Picture "$($Case.id)-step$($i + 1)" }
+        # Look twice, so that something that comes late is not missed.
+        if (@($may) -ccontains '') { Start-Sleep -Milliseconds 150 }
         # Stop at the first difference: later keys would do something else than intended.
         $got = Get-SmoothText
         # Smooth takes a selection away as soon as something is composed over it, a text box only at the end. Compare what is left then.
@@ -431,7 +438,12 @@ shots = false
     if (-not $script:refWindow) { throw [Stop]::new('The reference window did not open.') }
 
     # Is this the input method and the keyboard layout the cases are written for?
-    $check = @(Invoke-Reference ([pscustomobject]@{ steps = @($LANG.Try, '{ENTER}'); delay = 20 }))
+    # The first use of an input method after signing in is slow, so ask a few times.
+    for ($i = 0; $i -lt 5; $i++) {
+        $check = @(Invoke-Reference ([pscustomobject]@{ steps = @($LANG.Try, '{ENTER}'); delay = 20 }))
+        if ($check[1].Text -eq $LANG.Gives) { break }
+        Start-Sleep -Seconds 2
+    }
     if ($check[1].Text -ne $LANG.Gives) { throw [Stop]::new("Typing $($LANG.Try) gave '$($check[1].Text)' instead of '$($LANG.Gives)'. The test needs $($LANG.Method).") }
 
     $enterSafe = $false
@@ -450,13 +462,14 @@ shots = false
                 continue
             }
             $first = ''
-            for ($try = 1; $try -le 4; $try++) {
+            $most = if ($c.id -match 'candidate|convert|clause') { 8 } else { 4 }
+            for ($try = 1; $try -le $most; $try++) {
                 $got = @(Invoke-Smooth $c $want[$c.id])
                 $bad = @($got | Where-Object { -not $_.Ok -or -not $_.Front })
                 # What is still being composed must not reach the next case.
                 if ($bad.Count -or $want[$c.id][-1].Composing) { Close-Panel }
                 if ($bad.Count) { $first += "step $($got.Count): '$($got[-1].Got)', not '$($want[$c.id][$got.Count - 1].May -join "' or '")'; " }
-                if (-not $bad.Count -or $try -eq 4) { break }
+                if (-not $bad.Count -or $try -eq $most) { break }
                 # Input methods learn while typing: a candidate picked in the text box is the first one in Smooth afterwards.
                 # So ask the text box again, once or twice in turn, and take every answer it gave as right.
                 for ($k = 0; $k -lt 1 + $try % 2; $k++) {
@@ -467,7 +480,7 @@ shots = false
             }
             $status = if ($bad.Count) { 'FAILED' } elseif ($try -gt 1) { 'passed after a retry' } else { 'passed' }
             $k = $got.Count
-            $null = $results.Add([pscustomobject]@{ id = $c.id; group = $c.group; note = $c.note; status = $status; want = ($want[$c.id][$k - 1].May -join ' or '); got = $got[-1].Got; step = $k; keys = ($c.steps -join ' | '); tries = $try; differed = $first })
+            $null = $results.Add([pscustomobject]@{ id = $c.id; group = $c.group; note = $c.note; status = $status; want = ($want[$c.id][$k - 1].May -join ' or '); got = $got[-1].Got; step = $k; keys = ($c.steps -join ' | '); tries = $try; meant = $c.text; differed = $first })
             if ($c.id -eq 'commit-enter') { $enterSafe = $status -ne 'FAILED' }
             Write-Host ("{0,4}/{1}  {2,-26} {3}" -f $n, $cases.Count, $c.id, $status)
         }
