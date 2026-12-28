@@ -14,6 +14,8 @@ param(
     [string]$Out = '',
     [string[]]$Group = @(),
     [ValidateSet('zh', 'ja')][string]$Language = 'zh',
+    # '2/4' runs the second quarter, to share the work between machines.
+    [ValidatePattern('^\d+/\d+$')][string]$Part = '1/1',
     [switch]$Quick,
     [switch]$Reference
 )
@@ -210,6 +212,11 @@ if ($Quick) {
             $_.Group | Select-Object -First $most
         })
 }
+
+$which, $of = $Part -split '/' | ForEach-Object { [int]$_ }
+# The first case tells whether Enter is safe in the search, so every part has it.
+$number = 0
+$cases = @($cases | ForEach-Object { if ($_.id -eq 'commit-enter' -or $number % $of -eq $which - 1) { $_ }; $number++ })
 
 # --- the two windows under test
 

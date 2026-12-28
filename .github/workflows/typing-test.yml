@@ -15,10 +15,16 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { lang: zh, tag: zh-TW, tip: '0404:{B115690A-EA02-48D5-A231-E3578D2FDF80}{B2F9C502-1742-11D4-9790-0080C882687E}' }
-          - { lang: ja, tag: ja-JP, tip: '0411:{03B5835F-F03C-411B-9CE2-AA23E1171E36}{A76C93D9-5523-4E90-AAFA-4DB112F9AC76}' }
+          - { lang: zh, part: 1, of: 5, tag: zh-TW, tip: '0404:{B115690A-EA02-48D5-A231-E3578D2FDF80}{B2F9C502-1742-11D4-9790-0080C882687E}' }
+          - { lang: zh, part: 2, of: 5, tag: zh-TW, tip: '0404:{B115690A-EA02-48D5-A231-E3578D2FDF80}{B2F9C502-1742-11D4-9790-0080C882687E}' }
+          - { lang: zh, part: 3, of: 5, tag: zh-TW, tip: '0404:{B115690A-EA02-48D5-A231-E3578D2FDF80}{B2F9C502-1742-11D4-9790-0080C882687E}' }
+          - { lang: zh, part: 4, of: 5, tag: zh-TW, tip: '0404:{B115690A-EA02-48D5-A231-E3578D2FDF80}{B2F9C502-1742-11D4-9790-0080C882687E}' }
+          - { lang: zh, part: 5, of: 5, tag: zh-TW, tip: '0404:{B115690A-EA02-48D5-A231-E3578D2FDF80}{B2F9C502-1742-11D4-9790-0080C882687E}' }
+          - { lang: ja, part: 1, of: 3, tag: ja-JP, tip: '0411:{03B5835F-F03C-411B-9CE2-AA23E1171E36}{A76C93D9-5523-4E90-AAFA-4DB112F9AC76}' }
+          - { lang: ja, part: 2, of: 3, tag: ja-JP, tip: '0411:{03B5835F-F03C-411B-9CE2-AA23E1171E36}{A76C93D9-5523-4E90-AAFA-4DB112F9AC76}' }
+          - { lang: ja, part: 3, of: 3, tag: ja-JP, tip: '0411:{03B5835F-F03C-411B-9CE2-AA23E1171E36}{A76C93D9-5523-4E90-AAFA-4DB112F9AC76}' }
     runs-on: windows-2025
-    timeout-minutes: 120
+    timeout-minutes: 45
     defaults:
       run:
         shell: powershell
@@ -45,7 +51,7 @@ jobs:
           Get-Process ctfmon, TextInputHost -ErrorAction SilentlyContinue | Format-Table Name, Id, SessionId
       - name: Type
         run: |
-          powershell -NoProfile -ExecutionPolicy Bypass -File tests\typing\zhuyin-test.ps1 -Language ${{ matrix.lang }} -Out "$env:RUNNER_TEMP\results"
+          powershell -NoProfile -ExecutionPolicy Bypass -File tests\typing\zhuyin-test.ps1 -Language ${{ matrix.lang }} -Part ${{ matrix.part }}/${{ matrix.of }} -Out "$env:RUNNER_TEMP\results"
           Get-Content -Encoding UTF8 "$env:RUNNER_TEMP\results\report.md"
       - name: Picture of the screen
         if: always()
@@ -59,7 +65,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: results-${{ matrix.lang }}
+          name: results-${{ matrix.lang }}-${{ matrix.part }}
           path: ${{ runner.temp }}/results
       - name: Keep the results
         if: always()
@@ -69,4 +75,4 @@ jobs:
         run: |
           cd "$RUNNER_TEMP/results" && git init -q -b r && git config user.name typing-test && git config user.email actions@github.com
           git add -A && git commit -qm "${{ matrix.lang }} ${{ github.sha }}"
-          git push -qf "https://x-access-token:$GH_TOKEN@github.com/${{ github.repository }}" "r:typing-results-${{ matrix.lang }}"
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/${{ github.repository }}" "r:typing-results-${{ matrix.lang }}-${{ matrix.part }}"
