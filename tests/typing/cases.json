@@ -277,7 +277,10 @@
 "note": "Composing replaces the selection",
 "delay": 12,
 "shot": [],
-"text": null
+"text": null,
+"loose": [
+3
+]
 },
 {
 "id": "replace-cancel",
@@ -293,7 +296,10 @@
 "note": "Cancel after composing over a selection",
 "delay": 12,
 "shot": [],
-"text": null
+"text": null,
+"loose": [
+3
+]
 },
 {
 "id": "two-commits",
@@ -830,6 +836,25 @@
 "delay": 0,
 "shot": [],
 "text": null
+},
+{
+"id": "shift-fast",
+"group": "fast",
+"field": "todo",
+"steps": [
+"hk4g4",
+"{ENTER}",
+"{S-HOME}",
+"su3cl3",
+"{ENTER}"
+],
+"note": "Shift+Home let go at once, then composing",
+"delay": 0,
+"shot": [],
+"text": null,
+"loose": [
+3
+]
 },
 {
 "id": "phrase-001",

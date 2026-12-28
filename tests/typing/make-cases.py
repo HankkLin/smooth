@@ -85,6 +85,8 @@ for i,s in enumerate(S[:6]):
     add('fast',f'fast-{i+1}',[z(s),E],'All keys at once: '+s,delay=0,text=s)
 for i in range(6):
     add('fast',f'burst-{i+1}',[(nh+E)*4],'Four commits without a pause',delay=0)
+add('fast','shift-fast',[z('測試'),E,'{S-HOME}',nh,E],'Shift+Home let go at once, then composing',delay=0)
+C[-1]['loose']=[3]
 # common phrases
 P=[]
 for c,t in occ:
@@ -95,6 +97,8 @@ for i,t in enumerate(P): add('phrases',f'phrase-{i+1:03}',[z(t),E],t,text=t,dela
 L=sorted(syl)
 for i in range(0,len(L),10):
     b=L[i:i+10]; add('syllables',f'syllables-{i//10+1:03}',[''.join(map(keys,b)),E],' '.join(b),delay=6)
+for c in C:
+    if c['id'].startswith('replace-'): c['loose']=[3]
 ids=[c['id'] for c in C]; assert len(set(ids))==len(ids)
 json.dump(C,open(sys.argv[1],'w',encoding='utf8'),ensure_ascii=False,indent=0)
 from collections import Counter; print(Counter(c['group'] for c in C),len(C)); print(P[:30]); print([c for c in C if c['id']=='sentence-1'])

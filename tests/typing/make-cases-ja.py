@@ -53,6 +53,8 @@ for i,s in enumerate(S):
 add('long','very-long',[''.join(S[:4]),'_',E],'Four sentences in one composition',shot=[1])
 for i,s in enumerate(S[:6]): add('fast',f'fast-{i+1}',[s,E],'All keys at once: '+s,delay=0)
 for i in range(6): add('fast',f'burst-{i+1}',[(H+E)*4],'Four commits without a pause',delay=0)
+add('fast','shift-fast',['tesuto',E,'{S-HOME}',H,E],'Shift+Home let go at once, then composing',delay=0)
+C[-1]['loose']=[3]
 W='''nihon toukyou oosaka kyouto gakkou daigaku sensei gakusei kaisha shigoto denwa denki densha kuruma jitensha hikouki eki byouin
 ginkou yuubinkyoku toshokan kouen resutoran ryouri asagohan hirugohan bangohan mizu ocha ko-hi- gyuunyuu tamago yasai kudamono sakana
 niku kazoku chichi haha ani ane otouto imouto tomodachi kodomo otona namae jikan kyou ashita kinou raishuu sengetsu kotoshi
@@ -71,6 +73,8 @@ K+=['nn']+[c+v for c in 'ky sh ch ny hy my ry gy j by py'.split() for v in 'auo'
 K+='tta kka ssa ppa fa fi fe fo va vi vu ve vo ti di tu du she che je tsa wi we xa xi xu xe xo xya xyu xyo xtu ka- ki-'.split()
 for i in range(0,len(K),10):
     b=K[i:i+10]; add('kana',f'kana-{i//10+1:02}',[''.join(b),E],' '.join(b),delay=6)
+for c in C:
+    if c['id'].startswith('replace-'): c['loose']=[3]
 assert len({c['id'] for c in C})==len(C)
 json.dump(C,open(sys.argv[1],'w',encoding='utf8'),ensure_ascii=False,indent=0)
 from collections import Counter; print(len(C),Counter(c['group'] for c in C),len(K))

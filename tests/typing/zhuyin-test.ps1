@@ -380,7 +380,8 @@ function Invoke-Smooth($Case, $Expected) {
         if ($Case.shot -contains $i) { Save-Picture "$($Case.id)-step$($i + 1)" }
         # Stop at the first difference: later keys would do something else than intended.
         $got = Get-SmoothText
-        $ok = $may -ccontains $got
+        # Smooth takes a selection away as soon as something is composed over it, a text box only at the end. Compare what is left then.
+        $ok = $may -ccontains $got -or $Case.loose -contains $i
         [pscustomobject]@{ Got = $got; Ok = $ok; Front = ([Zt]::ForegroundPid() -eq $script:smooth.Id) }
         if (-not $ok) { Save-Picture "$($Case.id)-FAILED"; return }
     }
@@ -448,11 +449,13 @@ shots = false
                 $null = $results.Add([pscustomobject]@{ id = $c.id; group = $c.group; note = $c.note; status = 'skipped'; want = ''; got = ''; step = 0; keys = '' })
                 continue
             }
+            $first = ''
             for ($try = 1; $try -le 4; $try++) {
                 $got = @(Invoke-Smooth $c $want[$c.id])
                 $bad = @($got | Where-Object { -not $_.Ok -or -not $_.Front })
                 # What is still being composed must not reach the next case.
                 if ($bad.Count -or $want[$c.id][-1].Composing) { Close-Panel }
+                if ($bad.Count) { $first += "step $($got.Count): '$($got[-1].Got)', not '$($want[$c.id][$got.Count - 1].May -join "' or '")'; " }
                 if (-not $bad.Count -or $try -eq 4) { break }
                 # Input methods learn while typing: a candidate picked in the text box is the first one in Smooth afterwards.
                 # So ask the text box again, once or twice in turn, and take every answer it gave as right.
@@ -464,7 +467,7 @@ shots = false
             }
             $status = if ($bad.Count) { 'FAILED' } elseif ($try -gt 1) { 'passed after a retry' } else { 'passed' }
             $k = $got.Count
-            $null = $results.Add([pscustomobject]@{ id = $c.id; group = $c.group; note = $c.note; status = $status; want = ($want[$c.id][$k - 1].May -join ' or '); got = $got[-1].Got; step = $k; keys = ($c.steps -join ' | ') })
+            $null = $results.Add([pscustomobject]@{ id = $c.id; group = $c.group; note = $c.note; status = $status; want = ($want[$c.id][$k - 1].May -join ' or '); got = $got[-1].Got; step = $k; keys = ($c.steps -join ' | '); tries = $try; differed = $first })
             if ($c.id -eq 'commit-enter') { $enterSafe = $status -ne 'FAILED' }
             Write-Host ("{0,4}/{1}  {2,-26} {3}" -f $n, $cases.Count, $c.id, $status)
         }
