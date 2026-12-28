@@ -1,0 +1,6463 @@
+[
+{
+"id": "commit-enter",
+"group": "compose",
+"field": "todo",
+"steps": [
+"su3cl3",
+"{ENTER}"
+],
+"note": "Enter commits and must not also submit the to-do",
+"delay": 12,
+"shot": [
+0
+],
+"text": null
+},
+{
+"id": "half-syllable",
+"group": "compose",
+"field": "todo",
+"steps": [
+"su",
+"3",
+"{ENTER}"
+],
+"note": "Loose symbols, then a finished character",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "esc-clears",
+"group": "compose",
+"field": "todo",
+"steps": [
+"su3cl3",
+"{ESC}"
+],
+"note": "Esc drops the composition; the panel must stay open",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "esc-after-text",
+"group": "compose",
+"field": "todo",
+"steps": [
+"su3cl3",
+"{ENTER}",
+"su3cl3",
+"{ESC}"
+],
+"note": "Esc keeps what was committed before",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "back-symbol",
+"group": "compose",
+"field": "todo",
+"steps": [
+"su",
+"{BACK}",
+"{BACK}",
+"cl3",
+"{ENTER}"
+],
+"note": "Backspace removes loose symbols",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "back-character",
+"group": "compose",
+"field": "todo",
+"steps": [
+"su3cl3",
+"{BACK}",
+"{ENTER}"
+],
+"note": "Backspace removes a converted character",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "back-all",
+"group": "compose",
+"field": "todo",
+"steps": [
+"su3cl3",
+"{BACK}{BACK}",
+"cl3",
+"{ENTER}"
+],
+"note": "Backspace empties the composition, then typing goes on",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "back-committed",
+"group": "compose",
+"field": "todo",
+"steps": [
+"su3cl3",
+"{ENTER}",
+"{BACK}"
+],
+"note": "Backspace removes one committed character",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "left-insert",
+"group": "compose",
+"field": "todo",
+"steps": [
+"su3cl3",
+"{LEFT}",
+"a83",
+"{ENTER}"
+],
+"note": "Left arrow moves inside the composition",
+"delay": 12,
+"shot": [
+1
+],
+"text": null
+},
+{
+"id": "home-end",
+"group": "compose",
+"field": "todo",
+"steps": [
+"rup_wu0_wu0_fu4",
+"{HOME}",
+"su3cl3",
+"{END}",
+"su3cl3",
+"{ENTER}"
+],
+"note": "Home and End inside the composition",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "delete-in",
+"group": "compose",
+"field": "todo",
+"steps": [
+"rup_wu0_wu0_fu4",
+"{HOME}{DEL}",
+"{ENTER}"
+],
+"note": "Delete inside the composition",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "candidate-2",
+"group": "compose",
+"field": "todo",
+"steps": [
+"su3cl3",
+"{DOWN}",
+"2",
+"{ENTER}"
+],
+"note": "Candidate list, second choice",
+"delay": 12,
+"shot": [
+1
+],
+"text": null
+},
+{
+"id": "candidate-esc",
+"group": "compose",
+"field": "todo",
+"steps": [
+"su3cl3",
+"{DOWN}",
+"{ESC}",
+"{ENTER}"
+],
+"note": "Leave the candidate list, then commit",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "candidate-page",
+"group": "compose",
+"field": "todo",
+"steps": [
+"u4",
+"{DOWN}",
+"{PGDN}",
+"1",
+"{ENTER}"
+],
+"note": "Next page of candidates",
+"delay": 12,
+"shot": [
+2
+],
+"text": null
+},
+{
+"id": "candidate-arrows",
+"group": "compose",
+"field": "todo",
+"steps": [
+"u4",
+"{DOWN}",
+"{DOWN}{DOWN}",
+"{ENTER}",
+"{ENTER}"
+],
+"note": "Pick a candidate with the arrows",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "caret-middle",
+"group": "compose",
+"field": "todo",
+"steps": [
+"hk4g4",
+"{ENTER}",
+"{LEFT}",
+"su3cl3",
+"{ENTER}"
+],
+"note": "Compose in the middle of committed text",
+"delay": 12,
+"shot": [
+3
+],
+"text": null
+},
+{
+"id": "caret-start",
+"group": "compose",
+"field": "todo",
+"steps": [
+"hk4g4",
+"{ENTER}",
+"{HOME}",
+"su3cl3",
+"{ENTER}"
+],
+"note": "Compose in front of committed text",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "replace-selection",
+"group": "compose",
+"field": "todo",
+"steps": [
+"hk4g4",
+"{ENTER}",
+"{S-HOME}",
+"su3cl3",
+"{ENTER}"
+],
+"note": "Composing replaces the selection",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "replace-cancel",
+"group": "compose",
+"field": "todo",
+"steps": [
+"hk4g4",
+"{ENTER}",
+"{S-LEFT}",
+"su3cl3",
+"{ESC}"
+],
+"note": "Cancel after composing over a selection",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "two-commits",
+"group": "compose",
+"field": "todo",
+"steps": [
+"su3cl3",
+"{ENTER}",
+"vu,4vu,4",
+"{ENTER}"
+],
+"note": "Two commits in a row",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "reopen-while-composing",
+"group": "compose",
+"field": "todo",
+"steps": [
+"su3cl3",
+"{REOPEN}",
+"su3cl3",
+"{ENTER}"
+],
+"note": "Close the panel in the middle of a composition",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "english-chinese",
+"group": "switch",
+"field": "todo",
+"steps": [
+"su3cl3",
+"{ENTER}",
+"{SHIFT}",
+"abc",
+"{SHIFT}",
+"su3cl3",
+"{ENTER}"
+],
+"note": "Shift to English and back",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "english-inside",
+"group": "switch",
+"field": "todo",
+"steps": [
+"su3cl3",
+"{SHIFT}",
+"abc",
+"{SHIFT}",
+"{ENTER}"
+],
+"note": "Shift to English while composing",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "english-only",
+"group": "switch",
+"field": "todo",
+"steps": [
+"{SHIFT}",
+"hello_world"
+],
+"note": "Plain English through the input method",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "shift-letter",
+"group": "switch",
+"field": "todo",
+"steps": [
+"su3cl3",
+"{S-A}",
+"su3cl3",
+"{ENTER}"
+],
+"note": "Capital letter while composing",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "punctuation",
+"group": "switch",
+"field": "todo",
+"steps": [
+"su3cl3",
+"{S-,}",
+"{S-.}",
+"{S-/}",
+"{ENTER}"
+],
+"note": "Shift with punctuation keys",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "digits-english",
+"group": "switch",
+"field": "todo",
+"steps": [
+"{SHIFT}",
+"12345"
+],
+"note": "Digits in English mode",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "search-phrase",
+"group": "fields",
+"field": "search",
+"steps": [
+"hk4g4gj_bj4",
+"{ENTER}"
+],
+"note": "Commit in the search field",
+"delay": 12,
+"shot": [
+0
+],
+"text": null
+},
+{
+"id": "search-esc",
+"group": "fields",
+"field": "search",
+"steps": [
+"su3cl3",
+"{ESC}"
+],
+"note": "Esc in the search field",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "search-back",
+"group": "fields",
+"field": "search",
+"steps": [
+"su3cl3",
+"{BACK}",
+"{ENTER}"
+],
+"note": "Backspace in the search field",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "search-candidate",
+"group": "fields",
+"field": "search",
+"steps": [
+"su3cl3",
+"{DOWN}",
+"2",
+"{ENTER}"
+],
+"note": "Candidates in the search field",
+"delay": 12,
+"shot": [
+1
+],
+"text": null
+},
+{
+"id": "agenda-phrase",
+"group": "fields",
+"field": "agenda",
+"steps": [
+"hk4g4gj_bj4",
+"{ENTER}"
+],
+"note": "Commit in the agenda field",
+"delay": 12,
+"shot": [
+0
+],
+"text": null
+},
+{
+"id": "agenda-esc",
+"group": "fields",
+"field": "agenda",
+"steps": [
+"su3cl3",
+"{ESC}"
+],
+"note": "Esc in the agenda field",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "agenda-back",
+"group": "fields",
+"field": "agenda",
+"steps": [
+"su3cl3",
+"{BACK}",
+"{ENTER}"
+],
+"note": "Backspace in the agenda field",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "agenda-candidate",
+"group": "fields",
+"field": "agenda",
+"steps": [
+"su3cl3",
+"{DOWN}",
+"2",
+"{ENTER}"
+],
+"note": "Candidates in the agenda field",
+"delay": 12,
+"shot": [
+1
+],
+"text": null
+},
+{
+"id": "sentence-1",
+"group": "long",
+"field": "todo",
+"steps": [
+"rup_wu0_wu0_fu4cp3cl3ji3ap7u_fu3fm4ej/_m06n041j4",
+"{ENTER}"
+],
+"note": "今天天氣很好我們一起去公園散步",
+"delay": 12,
+"shot": [
+0
+],
+"text": "今天天氣很好我們一起去公園散步"
+},
+{
+"id": "sentence-2",
+"group": "long",
+"field": "todo",
+"steps": [
+"fu/3jp45k4zj4rup4u.3ao6u.3qu06u6u.4cl3t_2k7h0_wu/_",
+"{ENTER}"
+],
+"note": "請問這附近有沒有便宜又好吃的餐廳",
+"delay": 12,
+"shot": [],
+"text": "請問這附近有沒有便宜又好吃的餐廳"
+},
+{
+"id": "sentence-3",
+"group": "long",
+"field": "todo",
+"steps": [
+"ji3au/6wu0_vu84j3n0_2u03ul4ep_wj/6g4d9_cjo4",
+"{ENTER}"
+],
+"note": "我明天下午三點要跟同事開會",
+"delay": 12,
+"shot": [],
+"text": "我明天下午三點要跟同事開會"
+},
+{
+"id": "sentence-4",
+"group": "long",
+"field": "todo",
+"steps": [
+"w8_gji_5k4ek7jp4wu6fu6g6ao6u.3s84ai7ru0320_",
+"{ENTER}"
+],
+"note": "他說這個問題其實沒有那麼簡單",
+"delay": 12,
+"shot": [],
+"text": "他說這個問題其實沒有那麼簡單"
+},
+{
+"id": "sentence-5",
+"group": "long",
+"field": "todo",
+"steps": [
+"w961o32l4el_vm/6yji4el_wu,3284e94ul4xu;3ek7vul3g6",
+"{ENTER}"
+],
+"note": "台北到高雄坐高鐵大概要兩個小時",
+"delay": 12,
+"shot": [],
+"text": "台北到高雄坐高鐵大概要兩個小時"
+},
+{
+"id": "sentence-6",
+"group": "long",
+"field": "todo",
+"steps": [
+"vu_j;4su3dk3u3yl32u03cjo6ru8_vu._vu61j6ul4w94xo4",
+"{ENTER}"
+],
+"note": "希望你可以早點回家休息不要太累",
+"delay": 12,
+"shot": [],
+"text": "希望你可以早點回家休息不要太累"
+},
+{
+"id": "sentence-7",
+"group": "long",
+"field": "todo",
+"steps": [
+"5k41p3gj_2k7so4bj/6zo_t;6u.3fm4ji3vu;3wjo_ru04eo3284ru8_",
+"{ENTER}"
+],
+"note": "這本書的內容非常有趣我想推薦給大家",
+"delay": 12,
+"shot": [],
+"text": "這本書的內容非常有趣我想推薦給大家"
+},
+{
+"id": "sentence-8",
+"group": "long",
+"field": "todo",
+"steps": [
+"bj6eji3au/6wu0_vu84m3ji3ap7ru.4e93wu0_y94fm4",
+"{ENTER}"
+],
+"note": "如果明天下雨我們就改天再去",
+"delay": 12,
+"shot": [],
+"text": "如果明天下雨我們就改天再去"
+},
+{
+"id": "sentence-9",
+"group": "long",
+"field": "todo",
+"steps": [
+"2u04sl3wj6b062;4ru_nji3u3ji32k72;3041j6ru04xk7",
+"{ENTER}"
+],
+"note": "電腦突然當機所以我的檔案不見了",
+"delay": 12,
+"shot": [],
+"text": "電腦突然當機所以我的檔案不見了"
+},
+{
+"id": "sentence-10",
+"group": "long",
+"field": "todo",
+"steps": [
+"vm,6vu6vup_2k7m3u06vm_ul4g6ru0_ep_s94vup_",
+"{ENTER}"
+],
+"note": "學習新的語言需要時間跟耐心",
+"delay": 12,
+"shot": [],
+"text": "學習新的語言需要時間跟耐心"
+},
+{
+"id": "very-long",
+"group": "long",
+"field": "todo",
+"steps": [
+"rup_wu0_wu0_fu4cp3cl3ji3ap7u_fu3fm4ej/_m06n041j4fu/3jp45k4zj4rup4u.3ao6u.3qu06u6u.4cl3t_2k7h0_wu/_ji3au/6wu0_vu84j3n0_2u03ul4ep_wj/6g4d9_cjo4w8_gji_5k4ek7jp4wu6fu6g6ao6u.3s84ai7ru0320_",
+"{ENTER}"
+],
+"note": "Longer than the composition can hold",
+"delay": 12,
+"shot": [
+0
+],
+"text": "今天天氣很好我們一起去公園散步請問這附近有沒有便宜又好吃的餐廳我明天下午三點要跟同事開會他說這個問題其實沒有那麼簡單"
+},
+{
+"id": "fast-1",
+"group": "fast",
+"field": "todo",
+"steps": [
+"rup_wu0_wu0_fu4cp3cl3ji3ap7u_fu3fm4ej/_m06n041j4",
+"{ENTER}"
+],
+"note": "All keys at once: 今天天氣很好我們一起去公園散步",
+"delay": 0,
+"shot": [],
+"text": "今天天氣很好我們一起去公園散步"
+},
+{
+"id": "fast-2",
+"group": "fast",
+"field": "todo",
+"steps": [
+"fu/3jp45k4zj4rup4u.3ao6u.3qu06u6u.4cl3t_2k7h0_wu/_",
+"{ENTER}"
+],
+"note": "All keys at once: 請問這附近有沒有便宜又好吃的餐廳",
+"delay": 0,
+"shot": [],
+"text": "請問這附近有沒有便宜又好吃的餐廳"
+},
+{
+"id": "fast-3",
+"group": "fast",
+"field": "todo",
+"steps": [
+"ji3au/6wu0_vu84j3n0_2u03ul4ep_wj/6g4d9_cjo4",
+"{ENTER}"
+],
+"note": "All keys at once: 我明天下午三點要跟同事開會",
+"delay": 0,
+"shot": [],
+"text": "我明天下午三點要跟同事開會"
+},
+{
+"id": "fast-4",
+"group": "fast",
+"field": "todo",
+"steps": [
+"w8_gji_5k4ek7jp4wu6fu6g6ao6u.3s84ai7ru0320_",
+"{ENTER}"
+],
+"note": "All keys at once: 他說這個問題其實沒有那麼簡單",
+"delay": 0,
+"shot": [],
+"text": "他說這個問題其實沒有那麼簡單"
+},
+{
+"id": "fast-5",
+"group": "fast",
+"field": "todo",
+"steps": [
+"w961o32l4el_vm/6yji4el_wu,3284e94ul4xu;3ek7vul3g6",
+"{ENTER}"
+],
+"note": "All keys at once: 台北到高雄坐高鐵大概要兩個小時",
+"delay": 0,
+"shot": [],
+"text": "台北到高雄坐高鐵大概要兩個小時"
+},
+{
+"id": "fast-6",
+"group": "fast",
+"field": "todo",
+"steps": [
+"vu_j;4su3dk3u3yl32u03cjo6ru8_vu._vu61j6ul4w94xo4",
+"{ENTER}"
+],
+"note": "All keys at once: 希望你可以早點回家休息不要太累",
+"delay": 0,
+"shot": [],
+"text": "希望你可以早點回家休息不要太累"
+},
+{
+"id": "burst-1",
+"group": "fast",
+"field": "todo",
+"steps": [
+"su3cl3{ENTER}su3cl3{ENTER}su3cl3{ENTER}su3cl3{ENTER}"
+],
+"note": "Four commits without a pause",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "burst-2",
+"group": "fast",
+"field": "todo",
+"steps": [
+"su3cl3{ENTER}su3cl3{ENTER}su3cl3{ENTER}su3cl3{ENTER}"
+],
+"note": "Four commits without a pause",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "burst-3",
+"group": "fast",
+"field": "todo",
+"steps": [
+"su3cl3{ENTER}su3cl3{ENTER}su3cl3{ENTER}su3cl3{ENTER}"
+],
+"note": "Four commits without a pause",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "burst-4",
+"group": "fast",
+"field": "todo",
+"steps": [
+"su3cl3{ENTER}su3cl3{ENTER}su3cl3{ENTER}su3cl3{ENTER}"
+],
+"note": "Four commits without a pause",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "burst-5",
+"group": "fast",
+"field": "todo",
+"steps": [
+"su3cl3{ENTER}su3cl3{ENTER}su3cl3{ENTER}su3cl3{ENTER}"
+],
+"note": "Four commits without a pause",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "burst-6",
+"group": "fast",
+"field": "todo",
+"steps": [
+"su3cl3{ENTER}su3cl3{ENTER}su3cl3{ENTER}su3cl3{ENTER}"
+],
+"note": "Four commits without a pause",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "phrase-001",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ji3ap7",
+"{ENTER}"
+],
+"note": "我們",
+"delay": 6,
+"shot": [],
+"text": "我們"
+},
+{
+"id": "phrase-002",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"dk3u3",
+"{ENTER}"
+],
+"note": "可以",
+"delay": 6,
+"shot": [],
+"text": "可以"
+},
+{
+"id": "phrase-003",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ao6u.3",
+"{ENTER}"
+],
+"note": "沒有",
+"delay": 6,
+"shot": [],
+"text": "沒有"
+},
+{
+"id": "phrase-004",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"w96j0_",
+"{ENTER}"
+],
+"note": "台灣",
+"delay": 6,
+"shot": [],
+"text": "台灣"
+},
+{
+"id": "phrase-005",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"up_jo4",
+"{ENTER}"
+],
+"note": "因為",
+"delay": 6,
+"shot": [],
+"text": "因為"
+},
+{
+"id": "phrase-006",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"y4ru3",
+"{ENTER}"
+],
+"note": "自己",
+"delay": 6,
+"shot": [],
+"text": "自己"
+},
+{
+"id": "phrase-007",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"nji3u3",
+"{ENTER}"
+],
+"note": "所以",
+"delay": 6,
+"shot": [],
+"text": "所以"
+},
+{
+"id": "phrase-008",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"jp4wu6",
+"{ENTER}"
+],
+"note": "問題",
+"delay": 6,
+"shot": [],
+"text": "問題"
+},
+{
+"id": "phrase-009",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5k4ek7",
+"{ENTER}"
+],
+"note": "這個",
+"delay": 6,
+"shot": [],
+"text": "這個"
+},
+{
+"id": "phrase-010",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"dk3s/6",
+"{ENTER}"
+],
+"note": "可能",
+"delay": 6,
+"shot": [],
+"text": "可能"
+},
+{
+"id": "phrase-011",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"jo3m06",
+"{ENTER}"
+],
+"note": "委員",
+"delay": 6,
+"shot": [],
+"text": "委員"
+},
+{
+"id": "phrase-012",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"bj6eji3",
+"{ENTER}"
+],
+"note": "如果",
+"delay": 6,
+"shot": [],
+"text": "如果"
+},
+{
+"id": "phrase-013",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru.4g4",
+"{ENTER}"
+],
+"note": "就是",
+"delay": 6,
+"shot": [],
+"text": "就是"
+},
+{
+"id": "phrase-014",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5k4u;4",
+"{ENTER}"
+],
+"note": "這樣",
+"delay": 6,
+"shot": [],
+"text": "這樣"
+},
+{
+"id": "phrase-015",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vu04y94",
+"{ENTER}"
+],
+"note": "現在",
+"delay": 6,
+"shot": [],
+"text": "現在"
+},
+{
+"id": "phrase-016",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"g6c.4",
+"{ENTER}"
+],
+"note": "時候",
+"delay": 6,
+"shot": [],
+"text": "時候"
+},
+{
+"id": "phrase-017",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5/4zj3",
+"{ENTER}"
+],
+"note": "政府",
+"delay": 6,
+"shot": [],
+"text": "政府"
+},
+{
+"id": "phrase-018",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"204g4",
+"{ENTER}"
+],
+"note": "但是",
+"delay": 6,
+"shot": [],
+"text": "但是"
+},
+{
+"id": "phrase-019",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ej/_yji4",
+"{ENTER}"
+],
+"note": "工作",
+"delay": 6,
+"shot": [],
+"text": "工作"
+},
+{
+"id": "phrase-020",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"u3ru/_",
+"{ENTER}"
+],
+"note": "已經",
+"delay": 6,
+"shot": [],
+"text": "已經"
+},
+{
+"id": "phrase-021",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"u06ru.4",
+"{ENTER}"
+],
+"note": "研究",
+"delay": 6,
+"shot": [],
+"text": "研究"
+},
+{
+"id": "phrase-022",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5k4vu,_",
+"{ENTER}"
+],
+"note": "這些",
+"delay": 6,
+"shot": [],
+"text": "這些"
+},
+{
+"id": "phrase-023",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"gk4cjo4",
+"{ENTER}"
+],
+"note": "社會",
+"delay": 6,
+"shot": [],
+"text": "社會"
+},
+{
+"id": "phrase-024",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"u/_e9_",
+"{ENTER}"
+],
+"note": "應該",
+"delay": 6,
+"shot": [],
+"text": "應該"
+},
+{
+"id": "phrase-025",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"w961o3",
+"{ENTER}"
+],
+"note": "台北",
+"delay": 6,
+"shot": [],
+"text": "台北"
+},
+{
+"id": "phrase-026",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5_2l4",
+"{ENTER}"
+],
+"note": "知道",
+"delay": 6,
+"shot": [],
+"text": "知道"
+},
+{
+"id": "phrase-027",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"rup_wu0_",
+"{ENTER}"
+],
+"note": "今天",
+"delay": 6,
+"shot": [],
+"text": "今天"
+},
+{
+"id": "phrase-028",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vm,6g/_",
+"{ENTER}"
+],
+"note": "學生",
+"delay": 6,
+"shot": [],
+"text": "學生"
+},
+{
+"id": "phrase-029",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"1j6g4",
+"{ENTER}"
+],
+"note": "不是",
+"delay": 6,
+"shot": [],
+"text": "不是"
+},
+{
+"id": "phrase-030",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"c96g4",
+"{ENTER}"
+],
+"note": "還是",
+"delay": 6,
+"shot": [],
+"text": "還是"
+},
+{
+"id": "phrase-031",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2u4u_",
+"{ENTER}"
+],
+"note": "第一",
+"delay": 6,
+"shot": [],
+"text": "第一"
+},
+{
+"id": "phrase-032",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"aj4fu06",
+"{ENTER}"
+],
+"note": "目前",
+"delay": 6,
+"shot": [],
+"text": "目前"
+},
+{
+"id": "phrase-033",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ao3eji6",
+"{ENTER}"
+],
+"note": "美國",
+"delay": 6,
+"shot": [],
+"text": "美國"
+},
+{
+"id": "phrase-034",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"rul4m4",
+"{ENTER}"
+],
+"note": "教育",
+"delay": 6,
+"shot": [],
+"text": "教育"
+},
+{
+"id": "phrase-035",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ej/_n_",
+"{ENTER}"
+],
+"note": "公司",
+"delay": 6,
+"shot": [],
+"text": "公司"
+},
+{
+"id": "phrase-036",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"g3m/4",
+"{ENTER}"
+],
+"note": "使用",
+"delay": 6,
+"shot": [],
+"text": "使用"
+},
+{
+"id": "phrase-037",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"g6ru0_",
+"{ENTER}"
+],
+"note": "時間",
+"delay": 6,
+"shot": [],
+"text": "時間"
+},
+{
+"id": "phrase-038",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"d9_g3",
+"{ENTER}"
+],
+"note": "開始",
+"delay": 6,
+"shot": [],
+"text": "開始"
+},
+{
+"id": "phrase-039",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5j/_eji6",
+"{ENTER}"
+],
+"note": "中國",
+"delay": 6,
+"shot": [],
+"text": "中國"
+},
+{
+"id": "phrase-040",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vu_j;4",
+"{ENTER}"
+],
+"note": "希望",
+"delay": 6,
+"shot": [],
+"text": "希望"
+},
+{
+"id": "phrase-041",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru/_ru4",
+"{ENTER}"
+],
+"note": "經濟",
+"delay": 6,
+"shot": [],
+"text": "經濟"
+},
+{
+"id": "phrase-042",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"eji6ru8_",
+"{ENTER}"
+],
+"note": "國家",
+"delay": 6,
+"shot": [],
+"text": "國家"
+},
+{
+"id": "phrase-043",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"1ul3g4",
+"{ENTER}"
+],
+"note": "表示",
+"delay": 6,
+"shot": [],
+"text": "表示"
+},
+{
+"id": "phrase-044",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"z8_503",
+"{ENTER}"
+],
+"note": "發展",
+"delay": 6,
+"shot": [],
+"text": "發展"
+},
+{
+"id": "phrase-045",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"bp4jo6",
+"{ENTER}"
+],
+"note": "認為",
+"delay": 6,
+"shot": [],
+"text": "認為"
+},
+{
+"id": "phrase-046",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"cji62j/4",
+"{ENTER}"
+],
+"note": "活動",
+"delay": 6,
+"shot": [],
+"text": "活動"
+},
+{
+"id": "phrase-047",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"cp32ji_",
+"{ENTER}"
+],
+"note": "很多",
+"delay": 6,
+"shot": [],
+"text": "很多"
+},
+{
+"id": "phrase-048",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"1j4s/6",
+"{ENTER}"
+],
+"note": "不能",
+"delay": 6,
+"shot": [],
+"text": "不能"
+},
+{
+"id": "phrase-049",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"g/_cji6",
+"{ENTER}"
+],
+"note": "生活",
+"delay": 6,
+"shot": [],
+"text": "生活"
+},
+{
+"id": "phrase-050",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"g4ru,4",
+"{ENTER}"
+],
+"note": "世界",
+"delay": 6,
+"shot": [],
+"text": "世界"
+},
+{
+"id": "phrase-051",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"jp6cj84",
+"{ENTER}"
+],
+"note": "文化",
+"delay": 6,
+"shot": [],
+"text": "文化"
+},
+{
+"id": "phrase-052",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"284ru8_",
+"{ENTER}"
+],
+"note": "大家",
+"delay": 6,
+"shot": [],
+"text": "大家"
+},
+{
+"id": "phrase-053",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"d042l4",
+"{ENTER}"
+],
+"note": "看到",
+"delay": 6,
+"shot": [],
+"text": "看到"
+},
+{
+"id": "phrase-054",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"1j4zp4",
+"{ENTER}"
+],
+"note": "部分",
+"delay": 6,
+"shot": [],
+"text": "部分"
+},
+{
+"id": "phrase-055",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"1j4wj/6",
+"{ENTER}"
+],
+"note": "不同",
+"delay": 6,
+"shot": [],
+"text": "不同"
+},
+{
+"id": "phrase-056",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"q/6u.3",
+"{ENTER}"
+],
+"note": "朋友",
+"delay": 6,
+"shot": [],
+"text": "朋友"
+},
+{
+"id": "phrase-057",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2u4z;_",
+"{ENTER}"
+],
+"note": "地方",
+"delay": 6,
+"shot": [],
+"text": "地方"
+},
+{
+"id": "phrase-058",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"fu6g6",
+"{ENTER}"
+],
+"note": "其實",
+"delay": 6,
+"shot": [],
+"text": "其實"
+},
+{
+"id": "phrase-059",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"z;_g4",
+"{ENTER}"
+],
+"note": "方式",
+"delay": 6,
+"shot": [],
+"text": "方式"
+},
+{
+"id": "phrase-060",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"rup4vu/6",
+"{ENTER}"
+],
+"note": "進行",
+"delay": 6,
+"shot": [],
+"text": "進行"
+},
+{
+"id": "phrase-061",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"284vm,6",
+"{ENTER}"
+],
+"note": "大學",
+"delay": 6,
+"shot": [],
+"text": "大學"
+},
+{
+"id": "phrase-062",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"tj_x96",
+"{ENTER}"
+],
+"note": "出來",
+"delay": 6,
+"shot": [],
+"text": "出來"
+},
+{
+"id": "phrase-063",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5_c.4",
+"{ENTER}"
+],
+"note": "之後",
+"delay": 6,
+"shot": [],
+"text": "之後"
+},
+{
+"id": "phrase-064",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5j/4ul4",
+"{ENTER}"
+],
+"note": "重要",
+"delay": 6,
+"shot": [],
+"text": "重要"
+},
+{
+"id": "phrase-065",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"-4g6",
+"{ENTER}"
+],
+"note": "二十",
+"delay": 6,
+"shot": [],
+"text": "二十"
+},
+{
+"id": "phrase-066",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"u3ru6",
+"{ENTER}"
+],
+"note": "以及",
+"delay": 6,
+"shot": [],
+"text": "以及"
+},
+{
+"id": "phrase-067",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vm_ul4",
+"{ENTER}"
+],
+"note": "需要",
+"delay": 6,
+"shot": [],
+"text": "需要"
+},
+{
+"id": "phrase-068",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"fu6w8_",
+"{ENTER}"
+],
+"note": "其他",
+"delay": 6,
+"shot": [],
+"text": "其他"
+},
+{
+"id": "phrase-069",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"up_h3",
+"{ENTER}"
+],
+"note": "因此",
+"delay": 6,
+"shot": [],
+"text": "因此"
+},
+{
+"id": "phrase-070",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"b41p3",
+"{ENTER}"
+],
+"note": "日本",
+"delay": 6,
+"shot": [],
+"text": "日本"
+},
+{
+"id": "phrase-071",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vm32ji_",
+"{ENTER}"
+],
+"note": "許多",
+"delay": 6,
+"shot": [],
+"text": "許多"
+},
+{
+"id": "phrase-072",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"eji6ru4",
+"{ENTER}"
+],
+"note": "國際",
+"delay": 6,
+"shot": [],
+"text": "國際"
+},
+{
+"id": "phrase-073",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"fu3x96",
+"{ENTER}"
+],
+"note": "起來",
+"delay": 6,
+"shot": [],
+"text": "起來"
+},
+{
+"id": "phrase-074",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"zo_t;6",
+"{ENTER}"
+],
+"note": "非常",
+"delay": 6,
+"shot": [],
+"text": "非常"
+},
+{
+"id": "phrase-075",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"b06c.4",
+"{ENTER}"
+],
+"note": "然後",
+"delay": 6,
+"shot": [],
+"text": "然後"
+},
+{
+"id": "phrase-076",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vup_jp6",
+"{ENTER}"
+],
+"note": "新聞",
+"delay": 6,
+"shot": [],
+"text": "新聞"
+},
+{
+"id": "phrase-077",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2jo4m6",
+"{ENTER}"
+],
+"note": "對於",
+"delay": 6,
+"shot": [],
+"text": "對於"
+},
+{
+"id": "phrase-078",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ek4bp6",
+"{ENTER}"
+],
+"note": "個人",
+"delay": 6,
+"shot": [],
+"text": "個人"
+},
+{
+"id": "phrase-079",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"njo_b06",
+"{ENTER}"
+],
+"note": "雖然",
+"delay": 6,
+"shot": [],
+"text": "雖然"
+},
+{
+"id": "phrase-080",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"1u4vm_",
+"{ENTER}"
+],
+"note": "必須",
+"delay": 6,
+"shot": [],
+"text": "必須"
+},
+{
+"id": "phrase-081",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"z8_vu04",
+"{ENTER}"
+],
+"note": "發現",
+"delay": 6,
+"shot": [],
+"text": "發現"
+},
+{
+"id": "phrase-082",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"j;3xj4",
+"{ENTER}"
+],
+"note": "網路",
+"delay": 6,
+"shot": [],
+"text": "網路"
+},
+{
+"id": "phrase-083",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"s/6e.4",
+"{ENTER}"
+],
+"note": "能夠",
+"delay": 6,
+"shot": [],
+"text": "能夠"
+},
+{
+"id": "phrase-084",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"c96y7",
+"{ENTER}"
+],
+"note": "孩子",
+"delay": 6,
+"shot": [],
+"text": "孩子"
+},
+{
+"id": "phrase-085",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"z;_au04",
+"{ENTER}"
+],
+"note": "方面",
+"delay": 6,
+"shot": [],
+"text": "方面"
+},
+{
+"id": "phrase-086",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2k7cj84",
+"{ENTER}"
+],
+"note": "的話",
+"delay": 6,
+"shot": [],
+"text": "的話"
+},
+{
+"id": "phrase-087",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"u.6m6",
+"{ENTER}"
+],
+"note": "由於",
+"delay": 6,
+"shot": [],
+"text": "由於"
+},
+{
+"id": "phrase-088",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"cj06ru/4",
+"{ENTER}"
+],
+"note": "環境",
+"delay": 6,
+"shot": [],
+"text": "環境"
+},
+{
+"id": "phrase-089",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"tj6xk7",
+"{ENTER}"
+],
+"note": "除了",
+"delay": 6,
+"shot": [],
+"text": "除了"
+},
+{
+"id": "phrase-090",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2j/_vu_",
+"{ENTER}"
+],
+"note": "東西",
+"delay": 6,
+"shot": [],
+"text": "東西"
+},
+{
+"id": "phrase-091",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"bj6ck6",
+"{ENTER}"
+],
+"note": "如何",
+"delay": 6,
+"shot": [],
+"text": "如何"
+},
+{
+"id": "phrase-092",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"zj6j4",
+"{ENTER}"
+],
+"note": "服務",
+"delay": 6,
+"shot": [],
+"text": "服務"
+},
+{
+"id": "phrase-093",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vu4wj/3",
+"{ENTER}"
+],
+"note": "系統",
+"delay": 6,
+"shot": [],
+"text": "系統"
+},
+{
+"id": "phrase-094",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5j/_vup_",
+"{ENTER}"
+],
+"note": "中心",
+"delay": 6,
+"shot": [],
+"text": "中心"
+},
+{
+"id": "phrase-095",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"u/3vu;3",
+"{ENTER}"
+],
+"note": "影響",
+"delay": 6,
+"shot": [],
+"text": "影響"
+},
+{
+"id": "phrase-096",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ej0_vu4",
+"{ENTER}"
+],
+"note": "關係",
+"delay": 6,
+"shot": [],
+"text": "關係"
+},
+{
+"id": "phrase-097",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"g4t;3",
+"{ENTER}"
+],
+"note": "市場",
+"delay": 6,
+"shot": [],
+"text": "市場"
+},
+{
+"id": "phrase-098",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"t/6jo6",
+"{ENTER}"
+],
+"note": "成為",
+"delay": 6,
+"shot": [],
+"text": "成為"
+},
+{
+"id": "phrase-099",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"-6fu,3",
+"{ENTER}"
+],
+"note": "而且",
+"delay": 6,
+"shot": [],
+"text": "而且"
+},
+{
+"id": "phrase-100",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vm,6vul4",
+"{ENTER}"
+],
+"note": "學校",
+"delay": 6,
+"shot": [],
+"text": "學校"
+},
+{
+"id": "phrase-101",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2._g4",
+"{ENTER}"
+],
+"note": "都是",
+"delay": 6,
+"shot": [],
+"text": "都是"
+},
+{
+"id": "phrase-102",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"y_xul4",
+"{ENTER}"
+],
+"note": "資料",
+"delay": 6,
+"shot": [],
+"text": "資料"
+},
+{
+"id": "phrase-103",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru4xj4",
+"{ENTER}"
+],
+"note": "紀錄",
+"delay": 6,
+"shot": [],
+"text": "紀錄"
+},
+{
+"id": "phrase-104",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru4cj84",
+"{ENTER}"
+],
+"note": "計畫",
+"delay": 6,
+"shot": [],
+"text": "計畫"
+},
+{
+"id": "phrase-105",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"jo4x96",
+"{ENTER}"
+],
+"note": "未來",
+"delay": 6,
+"shot": [],
+"text": "未來"
+},
+{
+"id": "phrase-106",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"53g4",
+"{ENTER}"
+],
+"note": "只是",
+"delay": 6,
+"shot": [],
+"text": "只是"
+},
+{
+"id": "phrase-107",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"dk3g4",
+"{ENTER}"
+],
+"note": "可是",
+"delay": 6,
+"shot": [],
+"text": "可是"
+},
+{
+"id": "phrase-108",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"rup_su06",
+"{ENTER}"
+],
+"note": "今年",
+"delay": 6,
+"shot": [],
+"text": "今年"
+},
+{
+"id": "phrase-109",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"gk4ru4",
+"{ENTER}"
+],
+"note": "設計",
+"delay": 6,
+"shot": [],
+"text": "設計"
+},
+{
+"id": "phrase-110",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"1j6ul4",
+"{ENTER}"
+],
+"note": "不要",
+"delay": 6,
+"shot": [],
+"text": "不要"
+},
+{
+"id": "phrase-111",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"wk41u,6",
+"{ENTER}"
+],
+"note": "特別",
+"delay": 6,
+"shot": [],
+"text": "特別"
+},
+{
+"id": "phrase-112",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"xl3g_",
+"{ENTER}"
+],
+"note": "老師",
+"delay": 6,
+"shot": [],
+"text": "老師"
+},
+{
+"id": "phrase-113",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"eji6so4",
+"{ENTER}"
+],
+"note": "國內",
+"delay": 6,
+"shot": [],
+"text": "國內"
+},
+{
+"id": "phrase-114",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"fu4u,4",
+"{ENTER}"
+],
+"note": "企業",
+"delay": 6,
+"shot": [],
+"text": "企業"
+},
+{
+"id": "phrase-115",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"c96u.3",
+"{ENTER}"
+],
+"note": "還有",
+"delay": 6,
+"shot": [],
+"text": "還有"
+},
+{
+"id": "phrase-116",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"aup65j/4",
+"{ENTER}"
+],
+"note": "民眾",
+"delay": 6,
+"shot": [],
+"text": "民眾"
+},
+{
+"id": "phrase-117",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2u04sl3",
+"{ENTER}"
+],
+"note": "電腦",
+"delay": 6,
+"shot": [],
+"text": "電腦"
+},
+{
+"id": "phrase-118",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"u4gj4",
+"{ENTER}"
+],
+"note": "藝術",
+"delay": 6,
+"shot": [],
+"text": "藝術"
+},
+{
+"id": "phrase-119",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"284xj4",
+"{ENTER}"
+],
+"note": "大陸",
+"delay": 6,
+"shot": [],
+"text": "大陸"
+},
+{
+"id": "phrase-120",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"y_vmp4",
+"{ENTER}"
+],
+"note": "資訊",
+"delay": 6,
+"shot": [],
+"text": "資訊"
+},
+{
+"id": "phrase-121",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"tj_vu04",
+"{ENTER}"
+],
+"note": "出現",
+"delay": 6,
+"shot": [],
+"text": "出現"
+},
+{
+"id": "phrase-122",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"nji3u.3",
+"{ENTER}"
+],
+"note": "所有",
+"delay": 6,
+"shot": [],
+"text": "所有"
+},
+{
+"id": "phrase-123",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru,6eji3",
+"{ENTER}"
+],
+"note": "結果",
+"delay": 6,
+"shot": [],
+"text": "結果"
+},
+{
+"id": "phrase-124",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"bp6m06",
+"{ENTER}"
+],
+"note": "人員",
+"delay": 6,
+"shot": [],
+"text": "人員"
+},
+{
+"id": "phrase-125",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vu;_ej0_",
+"{ENTER}"
+],
+"note": "相關",
+"delay": 6,
+"shot": [],
+"text": "相關"
+},
+{
+"id": "phrase-126",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vu/65/4",
+"{ENTER}"
+],
+"note": "行政",
+"delay": 6,
+"shot": [],
+"text": "行政"
+},
+{
+"id": "phrase-127",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"j6z83",
+"{ENTER}"
+],
+"note": "無法",
+"delay": 6,
+"shot": [],
+"text": "無法"
+},
+{
+"id": "phrase-128",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"yjo4c.4",
+"{ENTER}"
+],
+"note": "最後",
+"delay": 6,
+"shot": [],
+"text": "最後"
+},
+{
+"id": "phrase-129",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"wj/6g6",
+"{ENTER}"
+],
+"note": "同時",
+"delay": 6,
+"shot": [],
+"text": "同時"
+},
+{
+"id": "phrase-130",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2u4fm_",
+"{ENTER}"
+],
+"note": "地區",
+"delay": 6,
+"shot": [],
+"text": "地區"
+},
+{
+"id": "phrase-131",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"z8_g/_",
+"{ENTER}"
+],
+"note": "發生",
+"delay": 6,
+"shot": [],
+"text": "發生"
+},
+{
+"id": "phrase-132",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"tj3xu3",
+"{ENTER}"
+],
+"note": "處理",
+"delay": 6,
+"shot": [],
+"text": "處理"
+},
+{
+"id": "phrase-133",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5j3ul4",
+"{ENTER}"
+],
+"note": "主要",
+"delay": 6,
+"shot": [],
+"text": "主要"
+},
+{
+"id": "phrase-134",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2u4-4",
+"{ENTER}"
+],
+"note": "第二",
+"delay": 6,
+"shot": [],
+"text": "第二"
+},
+{
+"id": "phrase-135",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"w.4eji4",
+"{ENTER}"
+],
+"note": "透過",
+"delay": 6,
+"shot": [],
+"text": "透過"
+},
+{
+"id": "phrase-136",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"yj/3wj/3",
+"{ENTER}"
+],
+"note": "總統",
+"delay": 6,
+"shot": [],
+"text": "總統"
+},
+{
+"id": "phrase-137",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5/454",
+"{ENTER}"
+],
+"note": "政治",
+"delay": 6,
+"shot": [],
+"text": "政治"
+},
+{
+"id": "phrase-138",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"u,3g4",
+"{ENTER}"
+],
+"note": "也是",
+"delay": 6,
+"shot": [],
+"text": "也是"
+},
+{
+"id": "phrase-139",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ej03xu3",
+"{ENTER}"
+],
+"note": "管理",
+"delay": 6,
+"shot": [],
+"text": "管理"
+},
+{
+"id": "phrase-140",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5p_2k7",
+"{ENTER}"
+],
+"note": "真的",
+"delay": 6,
+"shot": [],
+"text": "真的"
+},
+{
+"id": "phrase-141",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"gp454",
+"{ENTER}"
+],
+"note": "甚至",
+"delay": 6,
+"shot": [],
+"text": "甚至"
+},
+{
+"id": "phrase-142",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ji32k7",
+"{ENTER}"
+],
+"note": "我的",
+"delay": 6,
+"shot": [],
+"text": "我的"
+},
+{
+"id": "phrase-143",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"y4u.6",
+"{ENTER}"
+],
+"note": "自由",
+"delay": 6,
+"shot": [],
+"text": "自由"
+},
+{
+"id": "phrase-144",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"53u.3",
+"{ENTER}"
+],
+"note": "只有",
+"delay": 6,
+"shot": [],
+"text": "只有"
+},
+{
+"id": "phrase-145",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"1l42l3",
+"{ENTER}"
+],
+"note": "報導",
+"delay": 6,
+"shot": [],
+"text": "報導"
+},
+{
+"id": "phrase-146",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"eji4fm4",
+"{ENTER}"
+],
+"note": "過去",
+"delay": 6,
+"shot": [],
+"text": "過去"
+},
+{
+"id": "phrase-147",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vu;_2;_",
+"{ENTER}"
+],
+"note": "相當",
+"delay": 6,
+"shot": [],
+"text": "相當"
+},
+{
+"id": "phrase-148",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ul_fu.6",
+"{ENTER}"
+],
+"note": "要求",
+"delay": 6,
+"shot": [],
+"text": "要求"
+},
+{
+"id": "phrase-149",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"1o3g4",
+"{ENTER}"
+],
+"note": "北市",
+"delay": 6,
+"shot": [],
+"text": "北市"
+},
+{
+"id": "phrase-150",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"wu6tj_",
+"{ENTER}"
+],
+"note": "提出",
+"delay": 6,
+"shot": [],
+"text": "提出"
+},
+{
+"id": "phrase-151",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"y4b06",
+"{ENTER}"
+],
+"note": "自然",
+"delay": 6,
+"shot": [],
+"text": "自然"
+},
+{
+"id": "phrase-152",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"g4fu/6",
+"{ENTER}"
+],
+"note": "事情",
+"delay": 6,
+"shot": [],
+"text": "事情"
+},
+{
+"id": "phrase-153",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"x962k7",
+"{ENTER}"
+],
+"note": "來的",
+"delay": 6,
+"shot": [],
+"text": "來的"
+},
+{
+"id": "phrase-154",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5k45j/3",
+"{ENTER}"
+],
+"note": "這種",
+"delay": 6,
+"shot": [],
+"text": "這種"
+},
+{
+"id": "phrase-155",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"cl3vu;4",
+"{ENTER}"
+],
+"note": "好像",
+"delay": 6,
+"shot": [],
+"text": "好像"
+},
+{
+"id": "phrase-156",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"yl4t/6",
+"{ENTER}"
+],
+"note": "造成",
+"delay": 6,
+"shot": [],
+"text": "造成"
+},
+{
+"id": "phrase-157",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ao6wu3",
+"{ENTER}"
+],
+"note": "媒體",
+"delay": 6,
+"shot": [],
+"text": "媒體"
+},
+{
+"id": "phrase-158",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"rm,62u/4",
+"{ENTER}"
+],
+"note": "決定",
+"delay": 6,
+"shot": [],
+"text": "決定"
+},
+{
+"id": "phrase-159",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"53ul4",
+"{ENTER}"
+],
+"note": "只要",
+"delay": 6,
+"shot": [],
+"text": "只要"
+},
+{
+"id": "phrase-160",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2;_b06",
+"{ENTER}"
+],
+"note": "當然",
+"delay": 6,
+"shot": [],
+"text": "當然"
+},
+{
+"id": "phrase-161",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2941ul3",
+"{ENTER}"
+],
+"note": "代表",
+"delay": 6,
+"shot": [],
+"text": "代表"
+},
+{
+"id": "phrase-162",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"xu4g3",
+"{ENTER}"
+],
+"note": "歷史",
+"delay": 6,
+"shot": [],
+"text": "歷史"
+},
+{
+"id": "phrase-163",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"dj/_ru0_",
+"{ENTER}"
+],
+"note": "空間",
+"delay": 6,
+"shot": [],
+"text": "空間"
+},
+{
+"id": "phrase-164",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"w8_2k7",
+"{ENTER}"
+],
+"note": "他的",
+"delay": 6,
+"shot": [],
+"text": "他的"
+},
+{
+"id": "phrase-165",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru4gj4",
+"{ENTER}"
+],
+"note": "技術",
+"delay": 6,
+"shot": [],
+"text": "技術"
+},
+{
+"id": "phrase-166",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"el_vm/6",
+"{ENTER}"
+],
+"note": "高雄",
+"delay": 6,
+"shot": [],
+"text": "高雄"
+},
+{
+"id": "phrase-167",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"y/_ru8_",
+"{ENTER}"
+],
+"note": "增加",
+"delay": 6,
+"shot": [],
+"text": "增加"
+},
+{
+"id": "phrase-168",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"xu3au04",
+"{ENTER}"
+],
+"note": "裡面",
+"delay": 6,
+"shot": [],
+"text": "裡面"
+},
+{
+"id": "phrase-169",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"j06fm06",
+"{ENTER}"
+],
+"note": "完全",
+"delay": 6,
+"shot": [],
+"text": "完全"
+},
+{
+"id": "phrase-170",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"zp_5_",
+"{ENTER}"
+],
+"note": "分之",
+"delay": 6,
+"shot": [],
+"text": "分之"
+},
+{
+"id": "phrase-171",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"s84ek7",
+"{ENTER}"
+],
+"note": "那個",
+"delay": 6,
+"shot": [],
+"text": "那個"
+},
+{
+"id": "phrase-172",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5k4g4",
+"{ENTER}"
+],
+"note": "這是",
+"delay": 6,
+"shot": [],
+"text": "這是"
+},
+{
+"id": "phrase-173",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"1j4dk3",
+"{ENTER}"
+],
+"note": "不可",
+"delay": 6,
+"shot": [],
+"text": "不可"
+},
+{
+"id": "phrase-174",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"g6-4",
+"{ENTER}"
+],
+"note": "十二",
+"delay": 6,
+"shot": [],
+"text": "十二"
+},
+{
+"id": "phrase-175",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"20_jo4",
+"{ENTER}"
+],
+"note": "單位",
+"delay": 6,
+"shot": [],
+"text": "單位"
+},
+{
+"id": "phrase-176",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"u4fu3",
+"{ENTER}"
+],
+"note": "一起",
+"delay": 6,
+"shot": [],
+"text": "一起"
+},
+{
+"id": "phrase-177",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"so4bj/6",
+"{ENTER}"
+],
+"note": "內容",
+"delay": 6,
+"shot": [],
+"text": "內容"
+},
+{
+"id": "phrase-178",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"fu65j/_",
+"{ENTER}"
+],
+"note": "其中",
+"delay": 6,
+"shot": [],
+"text": "其中"
+},
+{
+"id": "phrase-179",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"u3c.4",
+"{ENTER}"
+],
+"note": "以後",
+"delay": 6,
+"shot": [],
+"text": "以後"
+},
+{
+"id": "phrase-180",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"yjo4rup4",
+"{ENTER}"
+],
+"note": "最近",
+"delay": 6,
+"shot": [],
+"text": "最近"
+},
+{
+"id": "phrase-181",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"yj35_",
+"{ENTER}"
+],
+"note": "組織",
+"delay": 6,
+"shot": [],
+"text": "組織"
+},
+{
+"id": "phrase-182",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vu3cj0_",
+"{ENTER}"
+],
+"note": "喜歡",
+"delay": 6,
+"shot": [],
+"text": "喜歡"
+},
+{
+"id": "phrase-183",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"bp4ck6",
+"{ENTER}"
+],
+"note": "任何",
+"delay": 6,
+"shot": [],
+"text": "任何"
+},
+{
+"id": "phrase-184",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ej0_ej;_",
+"{ENTER}"
+],
+"note": "觀光",
+"delay": 6,
+"shot": [],
+"text": "觀光"
+},
+{
+"id": "phrase-185",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"jo4xk7",
+"{ENTER}"
+],
+"note": "為了",
+"delay": 6,
+"shot": [],
+"text": "為了"
+},
+{
+"id": "phrase-186",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"up_m,4",
+"{ENTER}"
+],
+"note": "音樂",
+"delay": 6,
+"shot": [],
+"text": "音樂"
+},
+{
+"id": "phrase-187",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5j3u4",
+"{ENTER}"
+],
+"note": "主義",
+"delay": 6,
+"shot": [],
+"text": "主義"
+},
+{
+"id": "phrase-188",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru_cjo4",
+"{ENTER}"
+],
+"note": "機會",
+"delay": 6,
+"shot": [],
+"text": "機會"
+},
+{
+"id": "phrase-189",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"g6j3",
+"{ENTER}"
+],
+"note": "十五",
+"delay": 6,
+"shot": [],
+"text": "十五"
+},
+{
+"id": "phrase-190",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"cji4g4",
+"{ENTER}"
+],
+"note": "或是",
+"delay": 6,
+"shot": [],
+"text": "或是"
+},
+{
+"id": "phrase-191",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"g4y94",
+"{ENTER}"
+],
+"note": "是在",
+"delay": 6,
+"shot": [],
+"text": "是在"
+},
+{
+"id": "phrase-192",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"g4z.3",
+"{ENTER}"
+],
+"note": "是否",
+"delay": 6,
+"shot": [],
+"text": "是否"
+},
+{
+"id": "phrase-193",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"mp42j/4",
+"{ENTER}"
+],
+"note": "運動",
+"delay": 6,
+"shot": [],
+"text": "運動"
+},
+{
+"id": "phrase-194",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vu0_g/_",
+"{ENTER}"
+],
+"note": "先生",
+"delay": 6,
+"shot": [],
+"text": "先生"
+},
+{
+"id": "phrase-195",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"yji6wu0_",
+"{ENTER}"
+],
+"note": "昨天",
+"delay": 6,
+"shot": [],
+"text": "昨天"
+},
+{
+"id": "phrase-196",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"xul3ru,3",
+"{ENTER}"
+],
+"note": "了解",
+"delay": 6,
+"shot": [],
+"text": "了解"
+},
+{
+"id": "phrase-197",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5/4hk4",
+"{ENTER}"
+],
+"note": "政策",
+"delay": 6,
+"shot": [],
+"text": "政策"
+},
+{
+"id": "phrase-198",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru4xj4qu04",
+"{ENTER}"
+],
+"note": "紀錄片",
+"delay": 6,
+"shot": [],
+"text": "紀錄片"
+},
+{
+"id": "phrase-199",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru4vm4",
+"{ENTER}"
+],
+"note": "繼續",
+"delay": 6,
+"shot": [],
+"text": "繼續"
+},
+{
+"id": "phrase-200",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2u04u/3",
+"{ENTER}"
+],
+"note": "電影",
+"delay": 6,
+"shot": [],
+"text": "電影"
+},
+{
+"id": "phrase-201",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"yji4qup3",
+"{ENTER}"
+],
+"note": "作品",
+"delay": 6,
+"shot": [],
+"text": "作品"
+},
+{
+"id": "phrase-202",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vm03yk6",
+"{ENTER}"
+],
+"note": "選擇",
+"delay": 6,
+"shot": [],
+"text": "選擇"
+},
+{
+"id": "phrase-203",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"wl3xjp4",
+"{ENTER}"
+],
+"note": "討論",
+"delay": 6,
+"shot": [],
+"text": "討論"
+},
+{
+"id": "phrase-204",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2842k7",
+"{ENTER}"
+],
+"note": "大的",
+"delay": 6,
+"shot": [],
+"text": "大的"
+},
+{
+"id": "phrase-205",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"w961o3g4",
+"{ENTER}"
+],
+"note": "台北市",
+"delay": 6,
+"shot": [],
+"text": "台北市"
+},
+{
+"id": "phrase-206",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"n0_g6",
+"{ENTER}"
+],
+"note": "三十",
+"delay": 6,
+"shot": [],
+"text": "三十"
+},
+{
+"id": "phrase-207",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"w.6y_",
+"{ENTER}"
+],
+"note": "投資",
+"delay": 6,
+"shot": [],
+"text": "投資"
+},
+{
+"id": "phrase-208",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"u.3ej0_",
+"{ENTER}"
+],
+"note": "有關",
+"delay": 6,
+"shot": [],
+"text": "有關"
+},
+{
+"id": "phrase-209",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vu84x96",
+"{ENTER}"
+],
+"note": "下來",
+"delay": 6,
+"shot": [],
+"text": "下來"
+},
+{
+"id": "phrase-210",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"xu4m/4",
+"{ENTER}"
+],
+"note": "利用",
+"delay": 6,
+"shot": [],
+"text": "利用"
+},
+{
+"id": "phrase-211",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"g6u_",
+"{ENTER}"
+],
+"note": "十一",
+"delay": 6,
+"shot": [],
+"text": "十一"
+},
+{
+"id": "phrase-212",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"j06t/6",
+"{ENTER}"
+],
+"note": "完成",
+"delay": 6,
+"shot": [],
+"text": "完成"
+},
+{
+"id": "phrase-213",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2u04g4",
+"{ENTER}"
+],
+"note": "電視",
+"delay": 6,
+"shot": [],
+"text": "電視"
+},
+{
+"id": "phrase-214",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"y_m06",
+"{ENTER}"
+],
+"note": "資源",
+"delay": 6,
+"shot": [],
+"text": "資源"
+},
+{
+"id": "phrase-215",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru045j6",
+"{ENTER}"
+],
+"note": "建築",
+"delay": 6,
+"shot": [],
+"text": "建築"
+},
+{
+"id": "phrase-216",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"fu/6dj;4",
+"{ENTER}"
+],
+"note": "情況",
+"delay": 6,
+"shot": [],
+"text": "情況"
+},
+{
+"id": "phrase-217",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"h0_ru8_",
+"{ENTER}"
+],
+"note": "參加",
+"delay": 6,
+"shot": [],
+"text": "參加"
+},
+{
+"id": "phrase-218",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"104z83",
+"{ENTER}"
+],
+"note": "辦法",
+"delay": 6,
+"shot": [],
+"text": "辦法"
+},
+{
+"id": "phrase-219",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"t/6xu4",
+"{ENTER}"
+],
+"note": "成立",
+"delay": 6,
+"shot": [],
+"text": "成立"
+},
+{
+"id": "phrase-220",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"53tj_",
+"{ENTER}"
+],
+"note": "指出",
+"delay": 6,
+"shot": [],
+"text": "指出"
+},
+{
+"id": "phrase-221",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2;_g6",
+"{ENTER}"
+],
+"note": "當時",
+"delay": 6,
+"shot": [],
+"text": "當時"
+},
+{
+"id": "phrase-222",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"d9_z;4",
+"{ENTER}"
+],
+"note": "開放",
+"delay": 6,
+"shot": [],
+"text": "開放"
+},
+{
+"id": "phrase-223",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"xu/4j94",
+"{ENTER}"
+],
+"note": "另外",
+"delay": 6,
+"shot": [],
+"text": "另外"
+},
+{
+"id": "phrase-224",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2ul4t86",
+"{ENTER}"
+],
+"note": "調查",
+"delay": 6,
+"shot": [],
+"text": "調查"
+},
+{
+"id": "phrase-225",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"z;_z83",
+"{ENTER}"
+],
+"note": "方法",
+"delay": 6,
+"shot": [],
+"text": "方法"
+},
+{
+"id": "phrase-226",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"g.42l4",
+"{ENTER}"
+],
+"note": "受到",
+"delay": 6,
+"shot": [],
+"text": "受到"
+},
+{
+"id": "phrase-227",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"eji4t/6",
+"{ENTER}"
+],
+"note": "過程",
+"delay": 6,
+"shot": [],
+"text": "過程"
+},
+{
+"id": "phrase-228",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"wjo_2j/4",
+"{ENTER}"
+],
+"note": "推動",
+"delay": 6,
+"shot": [],
+"text": "推動"
+},
+{
+"id": "phrase-229",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vul_zo4",
+"{ENTER}"
+],
+"note": "消費",
+"delay": 6,
+"shot": [],
+"text": "消費"
+},
+{
+"id": "phrase-230",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"1j45;3",
+"{ENTER}"
+],
+"note": "部長",
+"delay": 6,
+"shot": [],
+"text": "部長"
+},
+{
+"id": "phrase-231",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5_ru0_",
+"{ENTER}"
+],
+"note": "之間",
+"delay": 6,
+"shot": [],
+"text": "之間"
+},
+{
+"id": "phrase-232",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"t03u,4",
+"{ENTER}"
+],
+"note": "產業",
+"delay": 6,
+"shot": [],
+"text": "產業"
+},
+{
+"id": "phrase-233",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5j/_u;_",
+"{ENTER}"
+],
+"note": "中央",
+"delay": 6,
+"shot": [],
+"text": "中央"
+},
+{
+"id": "phrase-234",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"g/_au/4",
+"{ENTER}"
+],
+"note": "生命",
+"delay": 6,
+"shot": [],
+"text": "生命"
+},
+{
+"id": "phrase-235",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"tj06wj/3",
+"{ENTER}"
+],
+"note": "傳統",
+"delay": 6,
+"shot": [],
+"text": "傳統"
+},
+{
+"id": "phrase-236",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru,_g.4",
+"{ENTER}"
+],
+"note": "接受",
+"delay": 6,
+"shot": [],
+"text": "接受"
+},
+{
+"id": "phrase-237",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"u.3bp6",
+"{ENTER}"
+],
+"note": "有人",
+"delay": 6,
+"shot": [],
+"text": "有人"
+},
+{
+"id": "phrase-238",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru/_u04",
+"{ENTER}"
+],
+"note": "經驗",
+"delay": 6,
+"shot": [],
+"text": "經驗"
+},
+{
+"id": "phrase-239",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"1j45_",
+"{ENTER}"
+],
+"note": "不知",
+"delay": 6,
+"shot": [],
+"text": "不知"
+},
+{
+"id": "phrase-240",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"193zp_",
+"{ENTER}"
+],
+"note": "百分",
+"delay": 6,
+"shot": [],
+"text": "百分"
+},
+{
+"id": "phrase-241",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"jo3m06cjo4",
+"{ENTER}"
+],
+"note": "委員會",
+"delay": 6,
+"shot": [],
+"text": "委員會"
+},
+{
+"id": "phrase-242",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru_1p3",
+"{ENTER}"
+],
+"note": "基本",
+"delay": 6,
+"shot": [],
+"text": "基本"
+},
+{
+"id": "phrase-243",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"nji3jo4",
+"{ENTER}"
+],
+"note": "所謂",
+"delay": 6,
+"shot": [],
+"text": "所謂"
+},
+{
+"id": "phrase-244",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"284e94",
+"{ENTER}"
+],
+"note": "大概",
+"delay": 6,
+"shot": [],
+"text": "大概"
+},
+{
+"id": "phrase-245",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"u,45k3",
+"{ENTER}"
+],
+"note": "業者",
+"delay": 6,
+"shot": [],
+"text": "業者"
+},
+{
+"id": "phrase-246",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5k4u;42k7",
+"{ENTER}"
+],
+"note": "這樣的",
+"delay": 6,
+"shot": [],
+"text": "這樣的"
+},
+{
+"id": "phrase-247",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"g6294",
+"{ENTER}"
+],
+"note": "時代",
+"delay": 6,
+"shot": [],
+"text": "時代"
+},
+{
+"id": "phrase-248",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"cjo4u4",
+"{ENTER}"
+],
+"note": "會議",
+"delay": 6,
+"shot": [],
+"text": "會議"
+},
+{
+"id": "phrase-249",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"1u04t/6",
+"{ENTER}"
+],
+"note": "變成",
+"delay": 6,
+"shot": [],
+"text": "變成"
+},
+{
+"id": "phrase-250",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru/_eji4",
+"{ENTER}"
+],
+"note": "經過",
+"delay": 6,
+"shot": [],
+"text": "經過"
+},
+{
+"id": "phrase-251",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ck6yji4",
+"{ENTER}"
+],
+"note": "合作",
+"delay": 6,
+"shot": [],
+"text": "合作"
+},
+{
+"id": "phrase-252",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"56ru,_",
+"{ENTER}"
+],
+"note": "直接",
+"delay": 6,
+"shot": [],
+"text": "直接"
+},
+{
+"id": "phrase-253",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"bj/6u4",
+"{ENTER}"
+],
+"note": "容易",
+"delay": 6,
+"shot": [],
+"text": "容易"
+},
+{
+"id": "phrase-254",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"0_fm06",
+"{ENTER}"
+],
+"note": "安全",
+"delay": 6,
+"shot": [],
+"text": "安全"
+},
+{
+"id": "phrase-255",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"eji6bp6",
+"{ENTER}"
+],
+"note": "國人",
+"delay": 6,
+"shot": [],
+"text": "國人"
+},
+{
+"id": "phrase-256",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2k7jp4wu6",
+"{ENTER}"
+],
+"note": "的問題",
+"delay": 6,
+"shot": [],
+"text": "的問題"
+},
+{
+"id": "phrase-257",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"1l4el4",
+"{ENTER}"
+],
+"note": "報告",
+"delay": 6,
+"shot": [],
+"text": "報告"
+},
+{
+"id": "phrase-258",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"u3g;4",
+"{ENTER}"
+],
+"note": "以上",
+"delay": 6,
+"shot": [],
+"text": "以上"
+},
+{
+"id": "phrase-259",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ej/_s/6",
+"{ENTER}"
+],
+"note": "功能",
+"delay": 6,
+"shot": [],
+"text": "功能"
+},
+{
+"id": "phrase-260",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"wj06wu3",
+"{ENTER}"
+],
+"note": "團體",
+"delay": 6,
+"shot": [],
+"text": "團體"
+},
+{
+"id": "phrase-261",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru45k3",
+"{ENTER}"
+],
+"note": "記者",
+"delay": 6,
+"shot": [],
+"text": "記者"
+},
+{
+"id": "phrase-262",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"aup6eji6",
+"{ENTER}"
+],
+"note": "民國",
+"delay": 6,
+"shot": [],
+"text": "民國"
+},
+{
+"id": "phrase-263",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vm,6vu6",
+"{ENTER}"
+],
+"note": "學習",
+"delay": 6,
+"shot": [],
+"text": "學習"
+},
+{
+"id": "phrase-264",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"eji6aup6",
+"{ENTER}"
+],
+"note": "國民",
+"delay": 6,
+"shot": [],
+"text": "國民"
+},
+{
+"id": "phrase-265",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"t03qup3",
+"{ENTER}"
+],
+"note": "產品",
+"delay": 6,
+"shot": [],
+"text": "產品"
+},
+{
+"id": "phrase-266",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"fm4su06",
+"{ENTER}"
+],
+"note": "去年",
+"delay": 6,
+"shot": [],
+"text": "去年"
+},
+{
+"id": "phrase-267",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5j3vu6",
+"{ENTER}"
+],
+"note": "主席",
+"delay": 6,
+"shot": [],
+"text": "主席"
+},
+{
+"id": "phrase-268",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5_fu06",
+"{ENTER}"
+],
+"note": "之前",
+"delay": 6,
+"shot": [],
+"text": "之前"
+},
+{
+"id": "phrase-269",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ejo_cj84",
+"{ENTER}"
+],
+"note": "規劃",
+"delay": 6,
+"shot": [],
+"text": "規劃"
+},
+{
+"id": "phrase-270",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"s84vu,_",
+"{ENTER}"
+],
+"note": "那些",
+"delay": 6,
+"shot": [],
+"text": "那些"
+},
+{
+"id": "phrase-271",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ul42u4",
+"{ENTER}"
+],
+"note": "要的",
+"delay": 6,
+"shot": [],
+"text": "要的"
+},
+{
+"id": "phrase-272",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"e03rm,6",
+"{ENTER}"
+],
+"note": "感覺",
+"delay": 6,
+"shot": [],
+"text": "感覺"
+},
+{
+"id": "phrase-273",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5p_2jo4",
+"{ENTER}"
+],
+"note": "針對",
+"delay": 6,
+"shot": [],
+"text": "針對"
+},
+{
+"id": "phrase-274",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"t03g/_",
+"{ENTER}"
+],
+"note": "產生",
+"delay": 6,
+"shot": [],
+"text": "產生"
+},
+{
+"id": "phrase-275",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"dk_ru4",
+"{ENTER}"
+],
+"note": "科技",
+"delay": 6,
+"shot": [],
+"text": "科技"
+},
+{
+"id": "phrase-276",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"u3fu06",
+"{ENTER}"
+],
+"note": "以前",
+"delay": 6,
+"shot": [],
+"text": "以前"
+},
+{
+"id": "phrase-277",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"g4g6",
+"{ENTER}"
+],
+"note": "事實",
+"delay": 6,
+"shot": [],
+"text": "事實"
+},
+{
+"id": "phrase-278",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"z83m04",
+"{ENTER}"
+],
+"note": "法院",
+"delay": 6,
+"shot": [],
+"text": "法院"
+},
+{
+"id": "phrase-279",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru,3rm,6",
+"{ENTER}"
+],
+"note": "解決",
+"delay": 6,
+"shot": [],
+"text": "解決"
+},
+{
+"id": "phrase-280",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2k62l4",
+"{ENTER}"
+],
+"note": "得到",
+"delay": 6,
+"shot": [],
+"text": "得到"
+},
+{
+"id": "phrase-281",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"5k4xu3",
+"{ENTER}"
+],
+"note": "這裡",
+"delay": 6,
+"shot": [],
+"text": "這裡"
+},
+{
+"id": "phrase-282",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ejo_2u/4",
+"{ENTER}"
+],
+"note": "規定",
+"delay": 6,
+"shot": [],
+"text": "規定"
+},
+{
+"id": "phrase-283",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"d9_z8_",
+"{ENTER}"
+],
+"note": "開發",
+"delay": 6,
+"shot": [],
+"text": "開發"
+},
+{
+"id": "phrase-284",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"1l3cj4",
+"{ENTER}"
+],
+"note": "保護",
+"delay": 6,
+"shot": [],
+"text": "保護"
+},
+{
+"id": "phrase-285",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru04xu4",
+"{ENTER}"
+],
+"note": "建立",
+"delay": 6,
+"shot": [],
+"text": "建立"
+},
+{
+"id": "phrase-286",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"s/6xu4",
+"{ENTER}"
+],
+"note": "能力",
+"delay": 6,
+"shot": [],
+"text": "能力"
+},
+{
+"id": "phrase-287",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"dk_vm,6",
+"{ENTER}"
+],
+"note": "科學",
+"delay": 6,
+"shot": [],
+"text": "科學"
+},
+{
+"id": "phrase-288",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"c.4x96",
+"{ENTER}"
+],
+"note": "後來",
+"delay": 6,
+"shot": [],
+"text": "後來"
+},
+{
+"id": "phrase-289",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru04u4",
+"{ENTER}"
+],
+"note": "建議",
+"delay": 6,
+"shot": [],
+"text": "建議"
+},
+{
+"id": "phrase-290",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"j3g6",
+"{ENTER}"
+],
+"note": "五十",
+"delay": 6,
+"shot": [],
+"text": "五十"
+},
+{
+"id": "phrase-291",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vu/6jo6",
+"{ENTER}"
+],
+"note": "行為",
+"delay": 6,
+"shot": [],
+"text": "行為"
+},
+{
+"id": "phrase-292",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"xu4z83",
+"{ENTER}"
+],
+"note": "立法",
+"delay": 6,
+"shot": [],
+"text": "立法"
+},
+{
+"id": "phrase-293",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"2u04y3",
+"{ENTER}"
+],
+"note": "電子",
+"delay": 6,
+"shot": [],
+"text": "電子"
+},
+{
+"id": "phrase-294",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"up6c;6",
+"{ENTER}"
+],
+"note": "銀行",
+"delay": 6,
+"shot": [],
+"text": "銀行"
+},
+{
+"id": "phrase-295",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"1ul3vu04",
+"{ENTER}"
+],
+"note": "表現",
+"delay": 6,
+"shot": [],
+"text": "表現"
+},
+{
+"id": "phrase-296",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ru84ek6",
+"{ENTER}"
+],
+"note": "價格",
+"delay": 6,
+"shot": [],
+"text": "價格"
+},
+{
+"id": "phrase-297",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"54m6",
+"{ENTER}"
+],
+"note": "至於",
+"delay": 6,
+"shot": [],
+"text": "至於"
+},
+{
+"id": "phrase-298",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"t/65;3",
+"{ENTER}"
+],
+"note": "成長",
+"delay": 6,
+"shot": [],
+"text": "成長"
+},
+{
+"id": "phrase-299",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"542j4",
+"{ENTER}"
+],
+"note": "制度",
+"delay": 6,
+"shot": [],
+"text": "制度"
+},
+{
+"id": "phrase-300",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ep_rm4",
+"{ENTER}"
+],
+"note": "根據",
+"delay": 6,
+"shot": [],
+"text": "根據"
+},
+{
+"id": "syllables-001",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"18_1831861841871i_1i31i61i41i7",
+"{ENTER}"
+],
+"note": "ㄅㄚ ㄅㄚˇ ㄅㄚˊ ㄅㄚˋ ㄅㄚ˙ ㄅㄛ ㄅㄛˇ ㄅㄛˊ ㄅㄛˋ ㄅㄛ˙",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-002",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"19_1931961941o_1o31o41o71l_1l3",
+"{ENTER}"
+],
+"note": "ㄅㄞ ㄅㄞˇ ㄅㄞˊ ㄅㄞˋ ㄅㄟ ㄅㄟˇ ㄅㄟˋ ㄅㄟ˙ ㄅㄠ ㄅㄠˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-003",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"1l61l41l710_1031041p_1p31p41;_",
+"{ENTER}"
+],
+"note": "ㄅㄠˊ ㄅㄠˋ ㄅㄠ˙ ㄅㄢ ㄅㄢˇ ㄅㄢˋ ㄅㄣ ㄅㄣˇ ㄅㄣˋ ㄅㄤ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-004",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"1;31;41/_1/31/61/41u_1u31u61u4",
+"{ENTER}"
+],
+"note": "ㄅㄤˇ ㄅㄤˋ ㄅㄥ ㄅㄥˇ ㄅㄥˊ ㄅㄥˋ ㄅㄧ ㄅㄧˇ ㄅㄧˊ ㄅㄧˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-005",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"1u,_1u,31u,61u,41ul_1ul31ul41u0_1u031u04",
+"{ENTER}"
+],
+"note": "ㄅㄧㄝ ㄅㄧㄝˇ ㄅㄧㄝˊ ㄅㄧㄝˋ ㄅㄧㄠ ㄅㄧㄠˇ ㄅㄧㄠˋ ㄅㄧㄢ ㄅㄧㄢˇ ㄅㄧㄢˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-006",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"1up_1up41u/_1u/31u/41j_1j31j61j4q8_",
+"{ENTER}"
+],
+"note": "ㄅㄧㄣ ㄅㄧㄣˋ ㄅㄧㄥ ㄅㄧㄥˇ ㄅㄧㄥˋ ㄅㄨ ㄅㄨˇ ㄅㄨˊ ㄅㄨˋ ㄆㄚ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-007",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"q86q84qi_qi3qi6qi4qi7q9_q93q96",
+"{ENTER}"
+],
+"note": "ㄆㄚˊ ㄆㄚˋ ㄆㄛ ㄆㄛˇ ㄆㄛˊ ㄆㄛˋ ㄆㄛ˙ ㄆㄞ ㄆㄞˇ ㄆㄞˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-008",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"q94qo_qo3qo6qo4ql_ql3ql6ql4q._",
+"{ENTER}"
+],
+"note": "ㄆㄞˋ ㄆㄟ ㄆㄟˇ ㄆㄟˊ ㄆㄟˋ ㄆㄠ ㄆㄠˇ ㄆㄠˊ ㄆㄠˋ ㄆㄡ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-009",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"q.3q.6q0_q03q06q04qp_qp3qp6q;_",
+"{ENTER}"
+],
+"note": "ㄆㄡˇ ㄆㄡˊ ㄆㄢ ㄆㄢˇ ㄆㄢˊ ㄆㄢˋ ㄆㄣ ㄆㄣˇ ㄆㄣˊ ㄆㄤ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-010",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"q;3q;6q;4q/_q/3q/6q/4qu_qu3qu6",
+"{ENTER}"
+],
+"note": "ㄆㄤˇ ㄆㄤˊ ㄆㄤˋ ㄆㄥ ㄆㄥˇ ㄆㄥˊ ㄆㄥˋ ㄆㄧ ㄆㄧˇ ㄆㄧˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-011",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"qu4qu,_qu,3qul_qul3qul6qul4qu0_qu06qu04",
+"{ENTER}"
+],
+"note": "ㄆㄧˋ ㄆㄧㄝ ㄆㄧㄝˇ ㄆㄧㄠ ㄆㄧㄠˇ ㄆㄧㄠˊ ㄆㄧㄠˋ ㄆㄧㄢ ㄆㄧㄢˊ ㄆㄧㄢˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-012",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"qup_qup3qup6qup4qu/_qu/3qu/6qu/4qj_qj3",
+"{ENTER}"
+],
+"note": "ㄆㄧㄣ ㄆㄧㄣˇ ㄆㄧㄣˊ ㄆㄧㄣˋ ㄆㄧㄥ ㄆㄧㄥˇ ㄆㄧㄥˊ ㄆㄧㄥˋ ㄆㄨ ㄆㄨˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-013",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"qj6qj4a8_a83a86a84a87ai_ai3ai6",
+"{ENTER}"
+],
+"note": "ㄆㄨˊ ㄆㄨˋ ㄇㄚ ㄇㄚˇ ㄇㄚˊ ㄇㄚˋ ㄇㄚ˙ ㄇㄛ ㄇㄛˇ ㄇㄛˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-014",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"ai4ai7ak7a93a96a94ao3ao6ao4ao7",
+"{ENTER}"
+],
+"note": "ㄇㄛˋ ㄇㄛ˙ ㄇㄜ˙ ㄇㄞˇ ㄇㄞˊ ㄇㄞˋ ㄇㄟˇ ㄇㄟˊ ㄇㄟˋ ㄇㄟ˙",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-015",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"al_al3al6al4a.3a.6a03a06a04ap_",
+"{ENTER}"
+],
+"note": "ㄇㄠ ㄇㄠˇ ㄇㄠˊ ㄇㄠˋ ㄇㄡˇ ㄇㄡˊ ㄇㄢˇ ㄇㄢˊ ㄇㄢˋ ㄇㄣ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-016",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"ap3ap6ap4ap7a;3a;6a/3a/6a/4au_",
+"{ENTER}"
+],
+"note": "ㄇㄣˇ ㄇㄣˊ ㄇㄣˋ ㄇㄣ˙ ㄇㄤˇ ㄇㄤˊ ㄇㄥˇ ㄇㄥˊ ㄇㄥˋ ㄇㄧ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-017",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"au3au6au4au,_au,4aul_aul3aul6aul4au._",
+"{ENTER}"
+],
+"note": "ㄇㄧˇ ㄇㄧˊ ㄇㄧˋ ㄇㄧㄝ ㄇㄧㄝˋ ㄇㄧㄠ ㄇㄧㄠˇ ㄇㄧㄠˊ ㄇㄧㄠˋ ㄇㄧㄡ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-018",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"au.4au03au06au04aup3aup6au/3au/6au/4aj3",
+"{ENTER}"
+],
+"note": "ㄇㄧㄡˋ ㄇㄧㄢˇ ㄇㄧㄢˊ ㄇㄧㄢˋ ㄇㄧㄣˇ ㄇㄧㄣˊ ㄇㄧㄥˇ ㄇㄧㄥˊ ㄇㄧㄥˋ ㄇㄨˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-019",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"aj6aj4z8_z83z86z84zi6zo_zo3zo6",
+"{ENTER}"
+],
+"note": "ㄇㄨˊ ㄇㄨˋ ㄈㄚ ㄈㄚˇ ㄈㄚˊ ㄈㄚˋ ㄈㄛˊ ㄈㄟ ㄈㄟˇ ㄈㄟˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-020",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"zo4z.3z.6z0_z03z06z04zp_zp3zp6",
+"{ENTER}"
+],
+"note": "ㄈㄟˋ ㄈㄡˇ ㄈㄡˊ ㄈㄢ ㄈㄢˇ ㄈㄢˊ ㄈㄢˋ ㄈㄣ ㄈㄣˇ ㄈㄣˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-021",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"zp4z;_z;3z;6z;4z/_z/3z/6z/4zul4",
+"{ENTER}"
+],
+"note": "ㄈㄣˋ ㄈㄤ ㄈㄤˇ ㄈㄤˊ ㄈㄤˋ ㄈㄥ ㄈㄥˇ ㄈㄥˊ ㄈㄥˋ ㄈㄧㄠˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-022",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"zj_zj3zj6zj428_2832862842k62k7",
+"{ENTER}"
+],
+"note": "ㄈㄨ ㄈㄨˇ ㄈㄨˊ ㄈㄨˋ ㄉㄚ ㄉㄚˇ ㄉㄚˊ ㄉㄚˋ ㄉㄜˊ ㄉㄜ˙",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-023",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"29_2932942o32l_2l32l62l42._2.3",
+"{ENTER}"
+],
+"note": "ㄉㄞ ㄉㄞˇ ㄉㄞˋ ㄉㄟˇ ㄉㄠ ㄉㄠˇ ㄉㄠˊ ㄉㄠˋ ㄉㄡ ㄉㄡˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-024",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"2.420_2032042;_2;32;42/_2/32/4",
+"{ENTER}"
+],
+"note": "ㄉㄡˋ ㄉㄢ ㄉㄢˇ ㄉㄢˋ ㄉㄤ ㄉㄤˇ ㄉㄤˋ ㄉㄥ ㄉㄥˇ ㄉㄥˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-025",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"2u_2u32u62u42u72u8_2u,_2u,62ul_2ul3",
+"{ENTER}"
+],
+"note": "ㄉㄧ ㄉㄧˇ ㄉㄧˊ ㄉㄧˋ ㄉㄧ˙ ㄉㄧㄚ ㄉㄧㄝ ㄉㄧㄝˊ ㄉㄧㄠ ㄉㄧㄠˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-026",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"2ul42u._2u0_2u032u042u/_2u/32u/42j_2j3",
+"{ENTER}"
+],
+"note": "ㄉㄧㄠˋ ㄉㄧㄡ ㄉㄧㄢ ㄉㄧㄢˇ ㄉㄧㄢˋ ㄉㄧㄥ ㄉㄧㄥˇ ㄉㄧㄥˋ ㄉㄨ ㄉㄨˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-027",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"2j62j42ji_2ji32ji62ji42ji72jo_2jo42j0_",
+"{ENTER}"
+],
+"note": "ㄉㄨˊ ㄉㄨˋ ㄉㄨㄛ ㄉㄨㄛˇ ㄉㄨㄛˊ ㄉㄨㄛˋ ㄉㄨㄛ˙ ㄉㄨㄟ ㄉㄨㄟˋ ㄉㄨㄢ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-028",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"2j032j042jp_2jp32jp42j/_2j/32j/4w8_w83",
+"{ENTER}"
+],
+"note": "ㄉㄨㄢˇ ㄉㄨㄢˋ ㄉㄨㄣ ㄉㄨㄣˇ ㄉㄨㄣˋ ㄉㄨㄥ ㄉㄨㄥˇ ㄉㄨㄥˋ ㄊㄚ ㄊㄚˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-029",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"w84w87wk4w9_w96w94w97wl_wl3wl6",
+"{ENTER}"
+],
+"note": "ㄊㄚˋ ㄊㄚ˙ ㄊㄜˋ ㄊㄞ ㄊㄞˊ ㄊㄞˋ ㄊㄞ˙ ㄊㄠ ㄊㄠˇ ㄊㄠˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-030",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"wl4w._w.3w.6w.4w.7w0_w03w06w04",
+"{ENTER}"
+],
+"note": "ㄊㄠˋ ㄊㄡ ㄊㄡˇ ㄊㄡˊ ㄊㄡˋ ㄊㄡ˙ ㄊㄢ ㄊㄢˇ ㄊㄢˊ ㄊㄢˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-031",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"w;_w;3w;6w;4w/6wu_wu3wu6wu4wu,_",
+"{ENTER}"
+],
+"note": "ㄊㄤ ㄊㄤˇ ㄊㄤˊ ㄊㄤˋ ㄊㄥˊ ㄊㄧ ㄊㄧˇ ㄊㄧˊ ㄊㄧˋ ㄊㄧㄝ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-032",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"wu,3wu,4wul_wul3wul6wul4wu0_wu03wu06wu04",
+"{ENTER}"
+],
+"note": "ㄊㄧㄝˇ ㄊㄧㄝˋ ㄊㄧㄠ ㄊㄧㄠˇ ㄊㄧㄠˊ ㄊㄧㄠˋ ㄊㄧㄢ ㄊㄧㄢˇ ㄊㄧㄢˊ ㄊㄧㄢˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-033",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"wu/_wu/3wu/6wu/4wj_wj3wj6wj4wji_wji3",
+"{ENTER}"
+],
+"note": "ㄊㄧㄥ ㄊㄧㄥˇ ㄊㄧㄥˊ ㄊㄧㄥˋ ㄊㄨ ㄊㄨˇ ㄊㄨˊ ㄊㄨˋ ㄊㄨㄛ ㄊㄨㄛˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-034",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"wji6wji4wjo_wjo3wjo6wjo4wj0_wj06wj04wjp_",
+"{ENTER}"
+],
+"note": "ㄊㄨㄛˊ ㄊㄨㄛˋ ㄊㄨㄟ ㄊㄨㄟˇ ㄊㄨㄟˊ ㄊㄨㄟˋ ㄊㄨㄢ ㄊㄨㄢˊ ㄊㄨㄢˋ ㄊㄨㄣ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-035",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"wjp3wjp6wjp4wj/_wj/3wj/6wj/4s8_s83s86",
+"{ENTER}"
+],
+"note": "ㄊㄨㄣˇ ㄊㄨㄣˊ ㄊㄨㄣˋ ㄊㄨㄥ ㄊㄨㄥˇ ㄊㄨㄥˊ ㄊㄨㄥˋ ㄋㄚ ㄋㄚˇ ㄋㄚˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-036",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"s84s87sk_sk4sk7s93s96s94s97so3",
+"{ENTER}"
+],
+"note": "ㄋㄚˋ ㄋㄚ˙ ㄋㄜ ㄋㄜˋ ㄋㄜ˙ ㄋㄞˇ ㄋㄞˊ ㄋㄞˋ ㄋㄞ˙ ㄋㄟˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-037",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"so4sl_sl3sl6sl4s.6s.4s0_s03s06",
+"{ENTER}"
+],
+"note": "ㄋㄟˋ ㄋㄠ ㄋㄠˇ ㄋㄠˊ ㄋㄠˋ ㄋㄡˊ ㄋㄡˋ ㄋㄢ ㄋㄢˇ ㄋㄢˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-038",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"s04sp4s;_s;3s;6s;4s;7s/6s/4su3",
+"{ENTER}"
+],
+"note": "ㄋㄢˋ ㄋㄣˋ ㄋㄤ ㄋㄤˇ ㄋㄤˊ ㄋㄤˋ ㄋㄤ˙ ㄋㄥˊ ㄋㄥˋ ㄋㄧˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-039",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"su6su4su,_su,6su,4sul3sul4su._su.3su.6",
+"{ENTER}"
+],
+"note": "ㄋㄧˊ ㄋㄧˋ ㄋㄧㄝ ㄋㄧㄝˊ ㄋㄧㄝˋ ㄋㄧㄠˇ ㄋㄧㄠˋ ㄋㄧㄡ ㄋㄧㄡˇ ㄋㄧㄡˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-040",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"su.4su03su06su04sup3sup6su;6su;4su;7su/3",
+"{ENTER}"
+],
+"note": "ㄋㄧㄡˋ ㄋㄧㄢˇ ㄋㄧㄢˊ ㄋㄧㄢˋ ㄋㄧㄣˇ ㄋㄧㄣˊ ㄋㄧㄤˊ ㄋㄧㄤˋ ㄋㄧㄤ˙ ㄋㄧㄥˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-041",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"su/6su/4sj3sj6sj4sji3sji6sji4sj03sj/6",
+"{ENTER}"
+],
+"note": "ㄋㄧㄥˊ ㄋㄧㄥˋ ㄋㄨˇ ㄋㄨˊ ㄋㄨˋ ㄋㄨㄛˇ ㄋㄨㄛˊ ㄋㄨㄛˋ ㄋㄨㄢˇ ㄋㄨㄥˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-042",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"sj/4sm3sm4sm,4x8_x83x86x84x87xk4",
+"{ENTER}"
+],
+"note": "ㄋㄨㄥˋ ㄋㄩˇ ㄋㄩˋ ㄋㄩㄝˋ ㄌㄚ ㄌㄚˇ ㄌㄚˊ ㄌㄚˋ ㄌㄚ˙ ㄌㄜˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-043",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"xk7x96x94xo_xo3xo6xo4xl_xl3xl6",
+"{ENTER}"
+],
+"note": "ㄌㄜ˙ ㄌㄞˊ ㄌㄞˋ ㄌㄟ ㄌㄟˇ ㄌㄟˊ ㄌㄟˋ ㄌㄠ ㄌㄠˇ ㄌㄠˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-044",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"xl4xl7x._x.3x.6x.4x.7x03x06x04",
+"{ENTER}"
+],
+"note": "ㄌㄠˋ ㄌㄠ˙ ㄌㄡ ㄌㄡˇ ㄌㄡˊ ㄌㄡˋ ㄌㄡ˙ ㄌㄢˇ ㄌㄢˊ ㄌㄢˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-045",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"x;_x;3x;6x;4x/3x/6x/4xu_xu3xu6",
+"{ENTER}"
+],
+"note": "ㄌㄤ ㄌㄤˇ ㄌㄤˊ ㄌㄤˋ ㄌㄥˇ ㄌㄥˊ ㄌㄥˋ ㄌㄧ ㄌㄧˇ ㄌㄧˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-046",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"xu4xu7xu83xu,_xu,3xu,4xul_xul3xul6xul4",
+"{ENTER}"
+],
+"note": "ㄌㄧˋ ㄌㄧ˙ ㄌㄧㄚˇ ㄌㄧㄝ ㄌㄧㄝˇ ㄌㄧㄝˋ ㄌㄧㄠ ㄌㄧㄠˇ ㄌㄧㄠˊ ㄌㄧㄠˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-047",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"xu._xu.3xu.6xu.4xu03xu06xu04xup3xup6xup4",
+"{ENTER}"
+],
+"note": "ㄌㄧㄡ ㄌㄧㄡˇ ㄌㄧㄡˊ ㄌㄧㄡˋ ㄌㄧㄢˇ ㄌㄧㄢˊ ㄌㄧㄢˋ ㄌㄧㄣˇ ㄌㄧㄣˊ ㄌㄧㄣˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-048",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"xu;3xu;6xu;4xu/_xu/3xu/6xu/4xj_xj3xj6",
+"{ENTER}"
+],
+"note": "ㄌㄧㄤˇ ㄌㄧㄤˊ ㄌㄧㄤˋ ㄌㄧㄥ ㄌㄧㄥˇ ㄌㄧㄥˊ ㄌㄧㄥˋ ㄌㄨ ㄌㄨˇ ㄌㄨˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-049",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"xj4xj7xji_xji3xji6xji4xj03xj06xj04xjp_",
+"{ENTER}"
+],
+"note": "ㄌㄨˋ ㄌㄨ˙ ㄌㄨㄛ ㄌㄨㄛˇ ㄌㄨㄛˊ ㄌㄨㄛˋ ㄌㄨㄢˇ ㄌㄨㄢˊ ㄌㄨㄢˋ ㄌㄨㄣ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-050",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"xjp3xjp6xjp4xj/3xj/6xj/4xm3xm6xm4xm,4",
+"{ENTER}"
+],
+"note": "ㄌㄨㄣˇ ㄌㄨㄣˊ ㄌㄨㄣˋ ㄌㄨㄥˇ ㄌㄨㄥˊ ㄌㄨㄥˋ ㄌㄩˇ ㄌㄩˊ ㄌㄩˋ ㄌㄩㄝˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-051",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"xm03xm06e8_e86e84e87ek_ek3ek6ek4",
+"{ENTER}"
+],
+"note": "ㄌㄩㄢˇ ㄌㄩㄢˊ ㄍㄚ ㄍㄚˊ ㄍㄚˋ ㄍㄚ˙ ㄍㄜ ㄍㄜˇ ㄍㄜˊ ㄍㄜˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-052",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"ek7e9_e93e94eo3el_el3el4e._e.3",
+"{ENTER}"
+],
+"note": "ㄍㄜ˙ ㄍㄞ ㄍㄞˇ ㄍㄞˋ ㄍㄟˇ ㄍㄠ ㄍㄠˇ ㄍㄠˋ ㄍㄡ ㄍㄡˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-053",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"e.4e0_e03e04ep_ep3ep6ep4e;_e;3",
+"{ENTER}"
+],
+"note": "ㄍㄡˋ ㄍㄢ ㄍㄢˇ ㄍㄢˋ ㄍㄣ ㄍㄣˇ ㄍㄣˊ ㄍㄣˋ ㄍㄤ ㄍㄤˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-054",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"e;4e/_e/3e/4ej_ej3ej6ej4ej7ej8_",
+"{ENTER}"
+],
+"note": "ㄍㄤˋ ㄍㄥ ㄍㄥˇ ㄍㄥˋ ㄍㄨ ㄍㄨˇ ㄍㄨˊ ㄍㄨˋ ㄍㄨ˙ ㄍㄨㄚ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-055",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"ej83ej84eji_eji3eji6eji4ej9_ej93ej94ejo_",
+"{ENTER}"
+],
+"note": "ㄍㄨㄚˇ ㄍㄨㄚˋ ㄍㄨㄛ ㄍㄨㄛˇ ㄍㄨㄛˊ ㄍㄨㄛˋ ㄍㄨㄞ ㄍㄨㄞˇ ㄍㄨㄞˋ ㄍㄨㄟ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-056",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"ejo3ejo4ej0_ej03ej04ejp3ejp4ej;_ej;3ej;4",
+"{ENTER}"
+],
+"note": "ㄍㄨㄟˇ ㄍㄨㄟˋ ㄍㄨㄢ ㄍㄨㄢˇ ㄍㄨㄢˋ ㄍㄨㄣˇ ㄍㄨㄣˋ ㄍㄨㄤ ㄍㄨㄤˇ ㄍㄨㄤˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-057",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"ej/_ej/3ej/4d8_d83d84dk_dk3dk6dk4",
+"{ENTER}"
+],
+"note": "ㄍㄨㄥ ㄍㄨㄥˇ ㄍㄨㄥˋ ㄎㄚ ㄎㄚˇ ㄎㄚˋ ㄎㄜ ㄎㄜˇ ㄎㄜˊ ㄎㄜˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-058",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"d9_d93d94dl_dl3dl4d._d.3d.4d0_",
+"{ENTER}"
+],
+"note": "ㄎㄞ ㄎㄞˇ ㄎㄞˋ ㄎㄠ ㄎㄠˇ ㄎㄠˋ ㄎㄡ ㄎㄡˇ ㄎㄡˋ ㄎㄢ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-059",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"d03d04dp3dp4d;_d;3d;6d;4d/_d/3",
+"{ENTER}"
+],
+"note": "ㄎㄢˇ ㄎㄢˋ ㄎㄣˇ ㄎㄣˋ ㄎㄤ ㄎㄤˇ ㄎㄤˊ ㄎㄤˋ ㄎㄥ ㄎㄥˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-060",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"dj_dj3dj4dj8_dj83dj84dji3dji4dj9_dj93",
+"{ENTER}"
+],
+"note": "ㄎㄨ ㄎㄨˇ ㄎㄨˋ ㄎㄨㄚ ㄎㄨㄚˇ ㄎㄨㄚˋ ㄎㄨㄛˇ ㄎㄨㄛˋ ㄎㄨㄞ ㄎㄨㄞˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-061",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"dj94djo_djo3djo6djo4dj0_dj03djp_djp3djp4",
+"{ENTER}"
+],
+"note": "ㄎㄨㄞˋ ㄎㄨㄟ ㄎㄨㄟˇ ㄎㄨㄟˊ ㄎㄨㄟˋ ㄎㄨㄢ ㄎㄨㄢˇ ㄎㄨㄣ ㄎㄨㄣˇ ㄎㄨㄣˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-062",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"dj;_dj;3dj;6dj;4dj/_dj/3dj/4c8_c83c86",
+"{ENTER}"
+],
+"note": "ㄎㄨㄤ ㄎㄨㄤˇ ㄎㄨㄤˊ ㄎㄨㄤˋ ㄎㄨㄥ ㄎㄨㄥˇ ㄎㄨㄥˋ ㄏㄚ ㄏㄚˇ ㄏㄚˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-063",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"ck_ck6ck4c9_c93c96c94co_co3cl_",
+"{ENTER}"
+],
+"note": "ㄏㄜ ㄏㄜˊ ㄏㄜˋ ㄏㄞ ㄏㄞˇ ㄏㄞˊ ㄏㄞˋ ㄏㄟ ㄏㄟˇ ㄏㄠ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-064",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"cl3cl6cl4c._c.3c.6c.4c0_c03c06",
+"{ENTER}"
+],
+"note": "ㄏㄠˇ ㄏㄠˊ ㄏㄠˋ ㄏㄡ ㄏㄡˇ ㄏㄡˊ ㄏㄡˋ ㄏㄢ ㄏㄢˇ ㄏㄢˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-065",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"c04cp3cp6cp4c;_c;3c;6c;4c/_c/6",
+"{ENTER}"
+],
+"note": "ㄏㄢˋ ㄏㄣˇ ㄏㄣˊ ㄏㄣˋ ㄏㄤ ㄏㄤˇ ㄏㄤˊ ㄏㄤˋ ㄏㄥ ㄏㄥˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-066",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"c/4cj_cj3cj6cj4cj8_cj86cj84cji_cji3",
+"{ENTER}"
+],
+"note": "ㄏㄥˋ ㄏㄨ ㄏㄨˇ ㄏㄨˊ ㄏㄨˋ ㄏㄨㄚ ㄏㄨㄚˊ ㄏㄨㄚˋ ㄏㄨㄛ ㄏㄨㄛˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-067",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"cji6cji4cji7cj96cj94cjo_cjo3cjo6cjo4cj0_",
+"{ENTER}"
+],
+"note": "ㄏㄨㄛˊ ㄏㄨㄛˋ ㄏㄨㄛ˙ ㄏㄨㄞˊ ㄏㄨㄞˋ ㄏㄨㄟ ㄏㄨㄟˇ ㄏㄨㄟˊ ㄏㄨㄟˋ ㄏㄨㄢ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-068",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"cj03cj06cj04cjp_cjp3cjp6cjp4cj;_cj;3cj;6",
+"{ENTER}"
+],
+"note": "ㄏㄨㄢˇ ㄏㄨㄢˊ ㄏㄨㄢˋ ㄏㄨㄣ ㄏㄨㄣˇ ㄏㄨㄣˊ ㄏㄨㄣˋ ㄏㄨㄤ ㄏㄨㄤˇ ㄏㄨㄤˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-069",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"cj;4cj/_cj/3cj/6cj/4ru_ru3ru6ru4ru8_",
+"{ENTER}"
+],
+"note": "ㄏㄨㄤˋ ㄏㄨㄥ ㄏㄨㄥˇ ㄏㄨㄥˊ ㄏㄨㄥˋ ㄐㄧ ㄐㄧˇ ㄐㄧˊ ㄐㄧˋ ㄐㄧㄚ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-070",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"ru83ru86ru84ru,_ru,3ru,6ru,4ru,7rul_rul3",
+"{ENTER}"
+],
+"note": "ㄐㄧㄚˇ ㄐㄧㄚˊ ㄐㄧㄚˋ ㄐㄧㄝ ㄐㄧㄝˇ ㄐㄧㄝˊ ㄐㄧㄝˋ ㄐㄧㄝ˙ ㄐㄧㄠ ㄐㄧㄠˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-071",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"rul6rul4ru._ru.3ru.4ru.7ru0_ru03ru04rup_",
+"{ENTER}"
+],
+"note": "ㄐㄧㄠˊ ㄐㄧㄠˋ ㄐㄧㄡ ㄐㄧㄡˇ ㄐㄧㄡˋ ㄐㄧㄡ˙ ㄐㄧㄢ ㄐㄧㄢˇ ㄐㄧㄢˋ ㄐㄧㄣ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-072",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"rup3rup4ru;_ru;3ru;4ru/_ru/3ru/4rm_rm3",
+"{ENTER}"
+],
+"note": "ㄐㄧㄣˇ ㄐㄧㄣˋ ㄐㄧㄤ ㄐㄧㄤˇ ㄐㄧㄤˋ ㄐㄧㄥ ㄐㄧㄥˇ ㄐㄧㄥˋ ㄐㄩ ㄐㄩˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-073",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"rm6rm4rm,_rm,3rm,6rm,4rm0_rm03rm04rmp_",
+"{ENTER}"
+],
+"note": "ㄐㄩˊ ㄐㄩˋ ㄐㄩㄝ ㄐㄩㄝˇ ㄐㄩㄝˊ ㄐㄩㄝˋ ㄐㄩㄢ ㄐㄩㄢˇ ㄐㄩㄢˋ ㄐㄩㄣ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-074",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"rmp3rmp4rm/_rm/3fu_fu3fu6fu4fu8_fu83",
+"{ENTER}"
+],
+"note": "ㄐㄩㄣˇ ㄐㄩㄣˋ ㄐㄩㄥ ㄐㄩㄥˇ ㄑㄧ ㄑㄧˇ ㄑㄧˊ ㄑㄧˋ ㄑㄧㄚ ㄑㄧㄚˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-075",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"fu84fu,_fu,3fu,6fu,4ful_ful3ful6ful4fu._",
+"{ENTER}"
+],
+"note": "ㄑㄧㄚˋ ㄑㄧㄝ ㄑㄧㄝˇ ㄑㄧㄝˊ ㄑㄧㄝˋ ㄑㄧㄠ ㄑㄧㄠˇ ㄑㄧㄠˊ ㄑㄧㄠˋ ㄑㄧㄡ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-076",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"fu.3fu.6fu0_fu03fu06fu04fup_fup3fup6fup4",
+"{ENTER}"
+],
+"note": "ㄑㄧㄡˇ ㄑㄧㄡˊ ㄑㄧㄢ ㄑㄧㄢˇ ㄑㄧㄢˊ ㄑㄧㄢˋ ㄑㄧㄣ ㄑㄧㄣˇ ㄑㄧㄣˊ ㄑㄧㄣˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-077",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"fu;_fu;3fu;6fu;4fu/_fu/3fu/6fu/4fm_fm3",
+"{ENTER}"
+],
+"note": "ㄑㄧㄤ ㄑㄧㄤˇ ㄑㄧㄤˊ ㄑㄧㄤˋ ㄑㄧㄥ ㄑㄧㄥˇ ㄑㄧㄥˊ ㄑㄧㄥˋ ㄑㄩ ㄑㄩˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-078",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"fm6fm4fm,_fm,6fm,4fm0_fm03fm06fm04fmp_",
+"{ENTER}"
+],
+"note": "ㄑㄩˊ ㄑㄩˋ ㄑㄩㄝ ㄑㄩㄝˊ ㄑㄩㄝˋ ㄑㄩㄢ ㄑㄩㄢˇ ㄑㄩㄢˊ ㄑㄩㄢˋ ㄑㄩㄣ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-079",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"fmp6fm/_fm/6vu_vu3vu6vu4vu7vu8_vu86",
+"{ENTER}"
+],
+"note": "ㄑㄩㄣˊ ㄑㄩㄥ ㄑㄩㄥˊ ㄒㄧ ㄒㄧˇ ㄒㄧˊ ㄒㄧˋ ㄒㄧ˙ ㄒㄧㄚ ㄒㄧㄚˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-080",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"vu84vu87vu,_vu,3vu,6vu,4vu,7vul_vul3vul6",
+"{ENTER}"
+],
+"note": "ㄒㄧㄚˋ ㄒㄧㄚ˙ ㄒㄧㄝ ㄒㄧㄝˇ ㄒㄧㄝˊ ㄒㄧㄝˋ ㄒㄧㄝ˙ ㄒㄧㄠ ㄒㄧㄠˇ ㄒㄧㄠˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-081",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"vul4vu._vu.3vu.4vu0_vu03vu06vu04vup_vup3",
+"{ENTER}"
+],
+"note": "ㄒㄧㄠˋ ㄒㄧㄡ ㄒㄧㄡˇ ㄒㄧㄡˋ ㄒㄧㄢ ㄒㄧㄢˇ ㄒㄧㄢˊ ㄒㄧㄢˋ ㄒㄧㄣ ㄒㄧㄣˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-082",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"vup6vup4vu;_vu;3vu;6vu;4vu/_vu/3vu/6vu/4",
+"{ENTER}"
+],
+"note": "ㄒㄧㄣˊ ㄒㄧㄣˋ ㄒㄧㄤ ㄒㄧㄤˇ ㄒㄧㄤˊ ㄒㄧㄤˋ ㄒㄧㄥ ㄒㄧㄥˇ ㄒㄧㄥˊ ㄒㄧㄥˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-083",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"vm_vm3vm6vm4vm,_vm,3vm,6vm,4vm0_vm03",
+"{ENTER}"
+],
+"note": "ㄒㄩ ㄒㄩˇ ㄒㄩˊ ㄒㄩˋ ㄒㄩㄝ ㄒㄩㄝˇ ㄒㄩㄝˊ ㄒㄩㄝˋ ㄒㄩㄢ ㄒㄩㄢˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-084",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"vm06vm04vmp_vmp6vmp4vm/_vm/6vm/45356",
+"{ENTER}"
+],
+"note": "ㄒㄩㄢˊ ㄒㄩㄢˋ ㄒㄩㄣ ㄒㄩㄣˊ ㄒㄩㄣˋ ㄒㄩㄥ ㄒㄩㄥˊ ㄒㄩㄥˋ ㄓˇ ㄓˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-085",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"5458_5835865845k_5k35k65k45k7",
+"{ENTER}"
+],
+"note": "ㄓˋ ㄓㄚ ㄓㄚˇ ㄓㄚˊ ㄓㄚˋ ㄓㄜ ㄓㄜˇ ㄓㄜˊ ㄓㄜˋ ㄓㄜ˙",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-086",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"59_5935965945l_5l35l65l45._5.3",
+"{ENTER}"
+],
+"note": "ㄓㄞ ㄓㄞˇ ㄓㄞˊ ㄓㄞˋ ㄓㄠ ㄓㄠˇ ㄓㄠˊ ㄓㄠˋ ㄓㄡ ㄓㄡˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-087",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"5.65.450_5035045p_5p35p45;_5;3",
+"{ENTER}"
+],
+"note": "ㄓㄡˊ ㄓㄡˋ ㄓㄢ ㄓㄢˇ ㄓㄢˋ ㄓㄣ ㄓㄣˇ ㄓㄣˋ ㄓㄤ ㄓㄤˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-088",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"5;45/_5/35/45j_5j35j65j45j8_5j83",
+"{ENTER}"
+],
+"note": "ㄓㄤˋ ㄓㄥ ㄓㄥˇ ㄓㄥˋ ㄓㄨ ㄓㄨˇ ㄓㄨˊ ㄓㄨˋ ㄓㄨㄚ ㄓㄨㄚˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-089",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"5ji_5ji65j9_5j935j945jo_5jo35jo45j0_5j03",
+"{ENTER}"
+],
+"note": "ㄓㄨㄛ ㄓㄨㄛˊ ㄓㄨㄞ ㄓㄨㄞˇ ㄓㄨㄞˋ ㄓㄨㄟ ㄓㄨㄟˇ ㄓㄨㄟˋ ㄓㄨㄢ ㄓㄨㄢˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-090",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"5j045jp_5jp35jp45j;_5j;35j;45j/_5j/35j/4",
+"{ENTER}"
+],
+"note": "ㄓㄨㄢˋ ㄓㄨㄣ ㄓㄨㄣˇ ㄓㄨㄣˋ ㄓㄨㄤ ㄓㄨㄤˇ ㄓㄨㄤˋ ㄓㄨㄥ ㄓㄨㄥˇ ㄓㄨㄥˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-091",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"t3t6t4t8_t83t86t84tk_tk3tk4",
+"{ENTER}"
+],
+"note": "ㄔˇ ㄔˊ ㄔˋ ㄔㄚ ㄔㄚˇ ㄔㄚˊ ㄔㄚˋ ㄔㄜ ㄔㄜˇ ㄔㄜˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-092",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"t9_t96t94tl_tl3tl6tl4t._t.3t.6",
+"{ENTER}"
+],
+"note": "ㄔㄞ ㄔㄞˊ ㄔㄞˋ ㄔㄠ ㄔㄠˇ ㄔㄠˊ ㄔㄠˋ ㄔㄡ ㄔㄡˇ ㄔㄡˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-093",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"t.4t0_t03t06t04tp_tp3tp6tp4t;_",
+"{ENTER}"
+],
+"note": "ㄔㄡˋ ㄔㄢ ㄔㄢˇ ㄔㄢˊ ㄔㄢˋ ㄔㄣ ㄔㄣˇ ㄔㄣˊ ㄔㄣˋ ㄔㄤ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-094",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"t;3t;6t;4t/_t/3t/6t/4tj_tj3tj6",
+"{ENTER}"
+],
+"note": "ㄔㄤˇ ㄔㄤˊ ㄔㄤˋ ㄔㄥ ㄔㄥˇ ㄔㄥˊ ㄔㄥˋ ㄔㄨ ㄔㄨˇ ㄔㄨˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-095",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"tj4tj8_tj83tji_tji4tj93tj96tj94tjo_tjo6",
+"{ENTER}"
+],
+"note": "ㄔㄨˋ ㄔㄨㄚ ㄔㄨㄚˇ ㄔㄨㄛ ㄔㄨㄛˋ ㄔㄨㄞˇ ㄔㄨㄞˊ ㄔㄨㄞˋ ㄔㄨㄟ ㄔㄨㄟˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-096",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"tjo4tj0_tj03tj06tj04tjp_tjp3tjp6tj;_tj;3",
+"{ENTER}"
+],
+"note": "ㄔㄨㄟˋ ㄔㄨㄢ ㄔㄨㄢˇ ㄔㄨㄢˊ ㄔㄨㄢˋ ㄔㄨㄣ ㄔㄨㄣˇ ㄔㄨㄣˊ ㄔㄨㄤ ㄔㄨㄤˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-097",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"tj;6tj;4tj/_tj/3tj/6tj/4g3g6g4g7",
+"{ENTER}"
+],
+"note": "ㄔㄨㄤˊ ㄔㄨㄤˋ ㄔㄨㄥ ㄔㄨㄥˇ ㄔㄨㄥˊ ㄔㄨㄥˋ ㄕˇ ㄕˊ ㄕˋ ㄕ˙",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-098",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"g8_g83g86g84gk_gk3gk6gk4g9_g93",
+"{ENTER}"
+],
+"note": "ㄕㄚ ㄕㄚˇ ㄕㄚˊ ㄕㄚˋ ㄕㄜ ㄕㄜˇ ㄕㄜˊ ㄕㄜˋ ㄕㄞ ㄕㄞˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-099",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"g94go6gl_gl3gl6gl4g._g.3g.6g.4",
+"{ENTER}"
+],
+"note": "ㄕㄞˋ ㄕㄟˊ ㄕㄠ ㄕㄠˇ ㄕㄠˊ ㄕㄠˋ ㄕㄡ ㄕㄡˇ ㄕㄡˊ ㄕㄡˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-100",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"g0_g03g04gp_gp3gp6gp4gp7g;_g;3",
+"{ENTER}"
+],
+"note": "ㄕㄢ ㄕㄢˇ ㄕㄢˋ ㄕㄣ ㄕㄣˇ ㄕㄣˊ ㄕㄣˋ ㄕㄣ˙ ㄕㄤ ㄕㄤˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-101",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"g;4g;7g/_g/3g/6g/4gj_gj3gj6gj4",
+"{ENTER}"
+],
+"note": "ㄕㄤˋ ㄕㄤ˙ ㄕㄥ ㄕㄥˇ ㄕㄥˊ ㄕㄥˋ ㄕㄨ ㄕㄨˇ ㄕㄨˊ ㄕㄨˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-102",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"gj7gj8_gj83gji_gji4gj9_gj93gj94gjo3gjo6",
+"{ENTER}"
+],
+"note": "ㄕㄨ˙ ㄕㄨㄚ ㄕㄨㄚˇ ㄕㄨㄛ ㄕㄨㄛˋ ㄕㄨㄞ ㄕㄨㄞˇ ㄕㄨㄞˋ ㄕㄨㄟˇ ㄕㄨㄟˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-103",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"gjo4gjo7gj0_gj04gjp3gjp4gj;_gj;3gj;4b4",
+"{ENTER}"
+],
+"note": "ㄕㄨㄟˋ ㄕㄨㄟ˙ ㄕㄨㄢ ㄕㄨㄢˋ ㄕㄨㄣˇ ㄕㄨㄣˋ ㄕㄨㄤ ㄕㄨㄤˇ ㄕㄨㄤˋ ㄖˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-104",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"bk3bk4bl3bl6bl4b.3b.6b.4b03b06",
+"{ENTER}"
+],
+"note": "ㄖㄜˇ ㄖㄜˋ ㄖㄠˇ ㄖㄠˊ ㄖㄠˋ ㄖㄡˇ ㄖㄡˊ ㄖㄡˋ ㄖㄢˇ ㄖㄢˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-105",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"bp3bp6bp4b;3b;6b;4b/_b/3b/6bj3",
+"{ENTER}"
+],
+"note": "ㄖㄣˇ ㄖㄣˊ ㄖㄣˋ ㄖㄤˇ ㄖㄤˊ ㄖㄤˋ ㄖㄥ ㄖㄥˇ ㄖㄥˊ ㄖㄨˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-106",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"bj6bj4bji4bjo3bjo6bjo4bj03bj06bjp_bjp4",
+"{ENTER}"
+],
+"note": "ㄖㄨˊ ㄖㄨˋ ㄖㄨㄛˋ ㄖㄨㄟˇ ㄖㄨㄟˊ ㄖㄨㄟˋ ㄖㄨㄢˇ ㄖㄨㄢˊ ㄖㄨㄣ ㄖㄨㄣˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-107",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"bj/3bj/6y3y4y7y8_y86yk3yk6yk4",
+"{ENTER}"
+],
+"note": "ㄖㄨㄥˇ ㄖㄨㄥˊ ㄗˇ ㄗˋ ㄗ˙ ㄗㄚ ㄗㄚˊ ㄗㄜˇ ㄗㄜˊ ㄗㄜˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-108",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"y9_y93y94yo6yl_yl3yl6yl4y._y.3",
+"{ENTER}"
+],
+"note": "ㄗㄞ ㄗㄞˇ ㄗㄞˋ ㄗㄟˊ ㄗㄠ ㄗㄠˇ ㄗㄠˊ ㄗㄠˋ ㄗㄡ ㄗㄡˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-109",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"y.4y0_y03y06y04yp3yp4y;_y;3y;4",
+"{ENTER}"
+],
+"note": "ㄗㄡˋ ㄗㄢ ㄗㄢˇ ㄗㄢˊ ㄗㄢˋ ㄗㄣˇ ㄗㄣˋ ㄗㄤ ㄗㄤˇ ㄗㄤˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-110",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"y/_y/4yj_yj3yj6yji_yji3yji6yji4yjo_",
+"{ENTER}"
+],
+"note": "ㄗㄥ ㄗㄥˋ ㄗㄨ ㄗㄨˇ ㄗㄨˊ ㄗㄨㄛ ㄗㄨㄛˇ ㄗㄨㄛˊ ㄗㄨㄛˋ ㄗㄨㄟ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-111",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"yjo3yjo4yj0_yj03yj04yjp_yjp3yjp4yj/_yj/3",
+"{ENTER}"
+],
+"note": "ㄗㄨㄟˇ ㄗㄨㄟˋ ㄗㄨㄢ ㄗㄨㄢˇ ㄗㄨㄢˋ ㄗㄨㄣ ㄗㄨㄣˇ ㄗㄨㄣˋ ㄗㄨㄥ ㄗㄨㄥˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-112",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"yj/4h3h6h4h8_h83h84hk4h9_h93",
+"{ENTER}"
+],
+"note": "ㄗㄨㄥˋ ㄘˇ ㄘˊ ㄘˋ ㄘㄚ ㄘㄚˇ ㄘㄚˋ ㄘㄜˋ ㄘㄞ ㄘㄞˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-113",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"h96h94hl_hl3hl6hl4h.4h0_h03h06",
+"{ENTER}"
+],
+"note": "ㄘㄞˊ ㄘㄞˋ ㄘㄠ ㄘㄠˇ ㄘㄠˊ ㄘㄠˋ ㄘㄡˋ ㄘㄢ ㄘㄢˇ ㄘㄢˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-114",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"h04hp_hp6h;_h;6h/_h/6h/4hj_hj6",
+"{ENTER}"
+],
+"note": "ㄘㄢˋ ㄘㄣ ㄘㄣˊ ㄘㄤ ㄘㄤˊ ㄘㄥ ㄘㄥˊ ㄘㄥˋ ㄘㄨ ㄘㄨˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-115",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"hj4hji_hji3hji6hji4hjo_hjo3hjo6hjo4hj0_",
+"{ENTER}"
+],
+"note": "ㄘㄨˋ ㄘㄨㄛ ㄘㄨㄛˇ ㄘㄨㄛˊ ㄘㄨㄛˋ ㄘㄨㄟ ㄘㄨㄟˇ ㄘㄨㄟˊ ㄘㄨㄟˋ ㄘㄨㄢ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-116",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"hj06hj04hjp_hjp3hjp6hjp4hj/_hj/6hj/4n3",
+"{ENTER}"
+],
+"note": "ㄘㄨㄢˊ ㄘㄨㄢˋ ㄘㄨㄣ ㄘㄨㄣˇ ㄘㄨㄣˊ ㄘㄨㄣˋ ㄘㄨㄥ ㄘㄨㄥˊ ㄘㄨㄥˋ ㄙˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-117",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"n4n7n8_n83n84nk4n9_n94nl_nl3",
+"{ENTER}"
+],
+"note": "ㄙˋ ㄙ˙ ㄙㄚ ㄙㄚˇ ㄙㄚˋ ㄙㄜˋ ㄙㄞ ㄙㄞˋ ㄙㄠ ㄙㄠˇ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-118",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"nl4nl7n._n.3n.4n0_n03n04np_n;_",
+"{ENTER}"
+],
+"note": "ㄙㄠˋ ㄙㄠ˙ ㄙㄡ ㄙㄡˇ ㄙㄡˋ ㄙㄢ ㄙㄢˇ ㄙㄢˋ ㄙㄣ ㄙㄤ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-119",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"n;3n;4n/_nj_nj6nj4nji_nji3nji4nji7",
+"{ENTER}"
+],
+"note": "ㄙㄤˇ ㄙㄤˋ ㄙㄥ ㄙㄨ ㄙㄨˊ ㄙㄨˋ ㄙㄨㄛ ㄙㄨㄛˇ ㄙㄨㄛˋ ㄙㄨㄛ˙",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-120",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"njo_njo3njo6njo4nj0_nj03nj04njp_njp3njp4",
+"{ENTER}"
+],
+"note": "ㄙㄨㄟ ㄙㄨㄟˇ ㄙㄨㄟˊ ㄙㄨㄟˋ ㄙㄨㄢ ㄙㄨㄢˇ ㄙㄨㄢˋ ㄙㄨㄣ ㄙㄨㄣˇ ㄙㄨㄣˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-121",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"nj/_nj/3nj/48487i6k3k6k4,4",
+"{ENTER}"
+],
+"note": "ㄙㄨㄥ ㄙㄨㄥˇ ㄙㄨㄥˋ ㄚˋ ㄚ˙ ㄛˊ ㄜˇ ㄜˊ ㄜˋ ㄝˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-122",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"939694o4l3l6l4.3.6.4",
+"{ENTER}"
+],
+"note": "ㄞˇ ㄞˊ ㄞˋ ㄟˋ ㄠˇ ㄠˊ ㄠˋ ㄡˇ ㄡˊ ㄡˋ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-123",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"030604p4p7;3;6;4-3-6",
+"{ENTER}"
+],
+"note": "ㄢˇ ㄢˊ ㄢˋ ㄣˋ ㄣ˙ ㄤˇ ㄤˊ ㄤˋ ㄦˇ ㄦˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-124",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"-4u3u6u4u7u8_u83u86u84u87",
+"{ENTER}"
+],
+"note": "ㄦˋ ㄧˇ ㄧˊ ㄧˋ ㄧ˙ ㄧㄚ ㄧㄚˇ ㄧㄚˊ ㄧㄚˋ ㄧㄚ˙",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-125",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"ui_uk4u,_u,3u,6u,4u96ul_ul3ul6",
+"{ENTER}"
+],
+"note": "ㄧㄛ ㄧㄜˋ ㄧㄝ ㄧㄝˇ ㄧㄝˊ ㄧㄝˋ ㄧㄞˊ ㄧㄠ ㄧㄠˇ ㄧㄠˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-126",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"ul4u._u.3u.6u.4u0_u03u06u04up_",
+"{ENTER}"
+],
+"note": "ㄧㄠˋ ㄧㄡ ㄧㄡˇ ㄧㄡˊ ㄧㄡˋ ㄧㄢ ㄧㄢˇ ㄧㄢˊ ㄧㄢˋ ㄧㄣ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-127",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"up3up6up4u;_u;3u;6u;4u/_u/3u/6",
+"{ENTER}"
+],
+"note": "ㄧㄣˇ ㄧㄣˊ ㄧㄣˋ ㄧㄤ ㄧㄤˇ ㄧㄤˊ ㄧㄤˋ ㄧㄥ ㄧㄥˇ ㄧㄥˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-128",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"u/4j3j6j4j8_j83j86j84j87ji_",
+"{ENTER}"
+],
+"note": "ㄧㄥˋ ㄨˇ ㄨˊ ㄨˋ ㄨㄚ ㄨㄚˇ ㄨㄚˊ ㄨㄚˋ ㄨㄚ˙ ㄨㄛ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-129",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"ji3ji4j9_j93j94jo_jo3jo6jo4j0_",
+"{ENTER}"
+],
+"note": "ㄨㄛˇ ㄨㄛˋ ㄨㄞ ㄨㄞˇ ㄨㄞˋ ㄨㄟ ㄨㄟˇ ㄨㄟˊ ㄨㄟˋ ㄨㄢ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-130",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"j03j06j04jp_jp3jp6jp4j;_j;3j;6",
+"{ENTER}"
+],
+"note": "ㄨㄢˇ ㄨㄢˊ ㄨㄢˋ ㄨㄣ ㄨㄣˇ ㄨㄣˊ ㄨㄣˋ ㄨㄤ ㄨㄤˇ ㄨㄤˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-131",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"j;4j/_j/3j/4m3m6m4m,_m,4m0_",
+"{ENTER}"
+],
+"note": "ㄨㄤˋ ㄨㄥ ㄨㄥˇ ㄨㄥˋ ㄩˇ ㄩˊ ㄩˋ ㄩㄝ ㄩㄝˋ ㄩㄢ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-132",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"m03m06m04mp_mp3mp6mp4m/_m/3m/6",
+"{ENTER}"
+],
+"note": "ㄩㄢˇ ㄩㄢˊ ㄩㄢˋ ㄩㄣ ㄩㄣˇ ㄩㄣˊ ㄩㄣˋ ㄩㄥ ㄩㄥˇ ㄩㄥˊ",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "syllables-133",
+"group": "syllables",
+"field": "todo",
+"steps": [
+"m/4",
+"{ENTER}"
+],
+"note": "ㄩㄥˋ",
+"delay": 6,
+"shot": [],
+"text": null
+}
+]

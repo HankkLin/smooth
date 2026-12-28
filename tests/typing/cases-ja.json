@@ -1,0 +1,2955 @@
+[
+{
+"id": "commit-enter",
+"group": "compose",
+"field": "todo",
+"steps": [
+"konnichiha",
+"{ENTER}"
+],
+"note": "Enter commits kana and must not also submit the to-do",
+"delay": 12,
+"shot": [
+0
+],
+"text": null
+},
+{
+"id": "convert",
+"group": "compose",
+"field": "todo",
+"steps": [
+"kanji",
+"_",
+"{ENTER}"
+],
+"note": "Space converts to kanji, Enter commits",
+"delay": 12,
+"shot": [
+1
+],
+"text": null
+},
+{
+"id": "convert-twice",
+"group": "compose",
+"field": "todo",
+"steps": [
+"kanji",
+"_",
+"_",
+"{ENTER}"
+],
+"note": "Second candidate, with the list open",
+"delay": 12,
+"shot": [
+2
+],
+"text": null
+},
+{
+"id": "convert-number",
+"group": "compose",
+"field": "todo",
+"steps": [
+"kisha",
+"_",
+"_",
+"2",
+"{ENTER}"
+],
+"note": "Pick a candidate by its number",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "convert-arrows",
+"group": "compose",
+"field": "todo",
+"steps": [
+"kisha",
+"_",
+"_",
+"{DOWN}{DOWN}",
+"{UP}",
+"{ENTER}"
+],
+"note": "Move through the candidates",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "convert-on",
+"group": "compose",
+"field": "todo",
+"steps": [
+"kanji",
+"_",
+"wo",
+"_",
+"{ENTER}"
+],
+"note": "Typing on commits the converted part",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "esc-reverts",
+"group": "compose",
+"field": "todo",
+"steps": [
+"kanji",
+"_",
+"{ESC}",
+"{ENTER}"
+],
+"note": "Esc goes back from kanji to kana",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "esc-clears",
+"group": "compose",
+"field": "todo",
+"steps": [
+"konnichiha",
+"{ESC}",
+"{ESC}"
+],
+"note": "Esc drops the composition; the panel must stay open",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "esc-after-text",
+"group": "compose",
+"field": "todo",
+"steps": [
+"konnichiha",
+"{ENTER}",
+"kanji",
+"{ESC}",
+"{ESC}"
+],
+"note": "Esc keeps what was committed before",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "back-romaji",
+"group": "compose",
+"field": "todo",
+"steps": [
+"kyo",
+"{BACK}",
+"{BACK}",
+"ka",
+"{ENTER}"
+],
+"note": "Backspace inside a syllable",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "back-converted",
+"group": "compose",
+"field": "todo",
+"steps": [
+"kanji",
+"_",
+"{BACK}",
+"{ENTER}"
+],
+"note": "Backspace after converting",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "back-committed",
+"group": "compose",
+"field": "todo",
+"steps": [
+"konnichiha",
+"{ENTER}",
+"{BACK}"
+],
+"note": "Backspace removes one committed character",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "left-insert",
+"group": "compose",
+"field": "todo",
+"steps": [
+"konnichiha",
+"{LEFT}{LEFT}",
+"ka",
+"{ENTER}"
+],
+"note": "Left arrow moves inside the composition",
+"delay": 12,
+"shot": [
+1
+],
+"text": null
+},
+{
+"id": "home-end",
+"group": "compose",
+"field": "todo",
+"steps": [
+"konnichiha",
+"{HOME}",
+"a",
+"{END}",
+"n",
+"n",
+"{ENTER}"
+],
+"note": "Home and End inside the composition",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "delete-in",
+"group": "compose",
+"field": "todo",
+"steps": [
+"konnichiha",
+"{HOME}{DEL}",
+"{ENTER}"
+],
+"note": "Delete inside the composition",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "clauses",
+"group": "compose",
+"field": "todo",
+"steps": [
+"watashihagakkouniikimasu",
+"_",
+"{RIGHT}",
+"_",
+"_",
+"{ENTER}"
+],
+"note": "Convert the second clause",
+"delay": 12,
+"shot": [
+2
+],
+"text": null
+},
+{
+"id": "clause-resize",
+"group": "compose",
+"field": "todo",
+"steps": [
+"kyouhaisyaniiku",
+"_",
+"{S-RIGHT}",
+"_",
+"{ENTER}"
+],
+"note": "Change the length of a clause",
+"delay": 12,
+"shot": [
+2
+],
+"text": null
+},
+{
+"id": "f6",
+"group": "compose",
+"field": "todo",
+"steps": [
+"sumu-zu",
+"{F6}",
+"{ENTER}"
+],
+"note": "F6 changes to hiragana",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "f7",
+"group": "compose",
+"field": "todo",
+"steps": [
+"sumu-zu",
+"{F7}",
+"{ENTER}"
+],
+"note": "F7 changes to katakana",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "f8",
+"group": "compose",
+"field": "todo",
+"steps": [
+"sumu-zu",
+"{F8}",
+"{ENTER}"
+],
+"note": "F8 changes to half-width katakana",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "f9",
+"group": "compose",
+"field": "todo",
+"steps": [
+"sumu-zu",
+"{F9}",
+"{ENTER}"
+],
+"note": "F9 changes to full-width letters",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "f10",
+"group": "compose",
+"field": "todo",
+"steps": [
+"sumu-zu",
+"{F10}",
+"{ENTER}"
+],
+"note": "F10 changes to plain letters",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "caret-middle",
+"group": "compose",
+"field": "todo",
+"steps": [
+"tesuto",
+"{ENTER}",
+"{LEFT}",
+"konnichiha",
+"{ENTER}"
+],
+"note": "Compose in the middle of committed text",
+"delay": 12,
+"shot": [
+3
+],
+"text": null
+},
+{
+"id": "caret-start",
+"group": "compose",
+"field": "todo",
+"steps": [
+"tesuto",
+"{ENTER}",
+"{HOME}",
+"kanji",
+"_",
+"{ENTER}"
+],
+"note": "Compose in front of committed text",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "replace-selection",
+"group": "compose",
+"field": "todo",
+"steps": [
+"tesuto",
+"{ENTER}",
+"{S-HOME}",
+"konnichiha",
+"{ENTER}"
+],
+"note": "Composing replaces the selection",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "replace-cancel",
+"group": "compose",
+"field": "todo",
+"steps": [
+"tesuto",
+"{ENTER}",
+"{S-LEFT}",
+"ka",
+"{ESC}"
+],
+"note": "Cancel after composing over a selection",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "two-commits",
+"group": "compose",
+"field": "todo",
+"steps": [
+"kanji",
+"_",
+"{ENTER}",
+"konnichiha",
+"{ENTER}"
+],
+"note": "Two commits in a row",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "reopen-while-composing",
+"group": "compose",
+"field": "todo",
+"steps": [
+"konnichiha",
+"{REOPEN}",
+"konnichiha",
+"{ENTER}"
+],
+"note": "Close the panel in the middle of a composition",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "off-on",
+"group": "switch",
+"field": "todo",
+"steps": [
+"konnichiha",
+"{ENTER}",
+"{IMEOFF}",
+"abc",
+"{IMEON}",
+"konnichiha",
+"{ENTER}"
+],
+"note": "Input method off and on again",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "off-only",
+"group": "switch",
+"field": "todo",
+"steps": [
+"{IMEOFF}",
+"hello_world"
+],
+"note": "Plain English with the input method off",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "shift-letter",
+"group": "switch",
+"field": "todo",
+"steps": [
+"{S-A}",
+"bc",
+"{ENTER}"
+],
+"note": "Capital letter starts plain letters",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "punctuation",
+"group": "switch",
+"field": "todo",
+"steps": [
+"hai,soudesu.",
+"{ENTER}"
+],
+"note": "Japanese comma and full stop",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "digits",
+"group": "switch",
+"field": "todo",
+"steps": [
+"2026nen",
+"_",
+"{ENTER}"
+],
+"note": "Digits before kana",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "search-convert",
+"group": "fields",
+"field": "search",
+"steps": [
+"nihongo",
+"_",
+"{ENTER}"
+],
+"note": "Convert and commit in the search field",
+"delay": 12,
+"shot": [
+1
+],
+"text": null
+},
+{
+"id": "search-esc",
+"group": "fields",
+"field": "search",
+"steps": [
+"konnichiha",
+"{ESC}",
+"{ESC}"
+],
+"note": "Esc in the search field",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "search-back",
+"group": "fields",
+"field": "search",
+"steps": [
+"konnichiha",
+"{BACK}",
+"{ENTER}"
+],
+"note": "Backspace in the search field",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "agenda-convert",
+"group": "fields",
+"field": "agenda",
+"steps": [
+"nihongo",
+"_",
+"{ENTER}"
+],
+"note": "Convert and commit in the agenda field",
+"delay": 12,
+"shot": [
+1
+],
+"text": null
+},
+{
+"id": "agenda-esc",
+"group": "fields",
+"field": "agenda",
+"steps": [
+"konnichiha",
+"{ESC}",
+"{ESC}"
+],
+"note": "Esc in the agenda field",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "agenda-back",
+"group": "fields",
+"field": "agenda",
+"steps": [
+"konnichiha",
+"{BACK}",
+"{ENTER}"
+],
+"note": "Backspace in the agenda field",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "sentence-1",
+"group": "long",
+"field": "todo",
+"steps": [
+"kyouhaiitenkidesune",
+"_",
+"{ENTER}"
+],
+"note": "kyouhaiitenkidesune",
+"delay": 12,
+"shot": [
+1
+],
+"text": null
+},
+{
+"id": "sentence-2",
+"group": "long",
+"field": "todo",
+"steps": [
+"ashitanogogosanjikarakaigigaarimasu",
+"_",
+"{ENTER}"
+],
+"note": "ashitanogogosanjikarakaigigaarimasu",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "sentence-3",
+"group": "long",
+"field": "todo",
+"steps": [
+"watashihamainichidenshadekaishaniikimasu",
+"_",
+"{ENTER}"
+],
+"note": "watashihamainichidenshadekaishaniikimasu",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "sentence-4",
+"group": "long",
+"field": "todo",
+"steps": [
+"konohonhatotemoomoshirokattadesu",
+"_",
+"{ENTER}"
+],
+"note": "konohonhatotemoomoshirokattadesu",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "sentence-5",
+"group": "long",
+"field": "todo",
+"steps": [
+"ekinochikakuniatarashiiresutorangadekimashita",
+"_",
+"{ENTER}"
+],
+"note": "ekinochikakuniatarashiiresutorangadekimashita",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "sentence-6",
+"group": "long",
+"field": "todo",
+"steps": [
+"shuumatsuhatomodachitoeigawomimashita",
+"_",
+"{ENTER}"
+],
+"note": "shuumatsuhatomodachitoeigawomimashita",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "sentence-7",
+"group": "long",
+"field": "todo",
+"steps": [
+"nihongonobenkyouhamuzukashiikedotanoshiidesu",
+"_",
+"{ENTER}"
+],
+"note": "nihongonobenkyouhamuzukashiikedotanoshiidesu",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "sentence-8",
+"group": "long",
+"field": "todo",
+"steps": [
+"pasokongakyuunitomattefairugakiemashita",
+"_",
+"{ENTER}"
+],
+"note": "pasokongakyuunitomattefairugakiemashita",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "sentence-9",
+"group": "long",
+"field": "todo",
+"steps": [
+"amegafuttaraiedeyukkuriyasumimasu",
+"_",
+"{ENTER}"
+],
+"note": "amegafuttaraiedeyukkuriyasumimasu",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "sentence-10",
+"group": "long",
+"field": "todo",
+"steps": [
+"chotto,matte.sugumodorimasukara.",
+"_",
+"{ENTER}"
+],
+"note": "chotto,matte.sugumodorimasukara.",
+"delay": 12,
+"shot": [],
+"text": null
+},
+{
+"id": "very-long",
+"group": "long",
+"field": "todo",
+"steps": [
+"kyouhaiitenkidesuneashitanogogosanjikarakaigigaarimasuwatashihamainichidenshadekaishaniikimasukonohonhatotemoomoshirokattadesu",
+"_",
+"{ENTER}"
+],
+"note": "Four sentences in one composition",
+"delay": 12,
+"shot": [
+1
+],
+"text": null
+},
+{
+"id": "fast-1",
+"group": "fast",
+"field": "todo",
+"steps": [
+"kyouhaiitenkidesune",
+"{ENTER}"
+],
+"note": "All keys at once: kyouhaiitenkidesune",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "fast-2",
+"group": "fast",
+"field": "todo",
+"steps": [
+"ashitanogogosanjikarakaigigaarimasu",
+"{ENTER}"
+],
+"note": "All keys at once: ashitanogogosanjikarakaigigaarimasu",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "fast-3",
+"group": "fast",
+"field": "todo",
+"steps": [
+"watashihamainichidenshadekaishaniikimasu",
+"{ENTER}"
+],
+"note": "All keys at once: watashihamainichidenshadekaishaniikimasu",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "fast-4",
+"group": "fast",
+"field": "todo",
+"steps": [
+"konohonhatotemoomoshirokattadesu",
+"{ENTER}"
+],
+"note": "All keys at once: konohonhatotemoomoshirokattadesu",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "fast-5",
+"group": "fast",
+"field": "todo",
+"steps": [
+"ekinochikakuniatarashiiresutorangadekimashita",
+"{ENTER}"
+],
+"note": "All keys at once: ekinochikakuniatarashiiresutorangadekimashita",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "fast-6",
+"group": "fast",
+"field": "todo",
+"steps": [
+"shuumatsuhatomodachitoeigawomimashita",
+"{ENTER}"
+],
+"note": "All keys at once: shuumatsuhatomodachitoeigawomimashita",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "burst-1",
+"group": "fast",
+"field": "todo",
+"steps": [
+"konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}"
+],
+"note": "Four commits without a pause",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "burst-2",
+"group": "fast",
+"field": "todo",
+"steps": [
+"konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}"
+],
+"note": "Four commits without a pause",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "burst-3",
+"group": "fast",
+"field": "todo",
+"steps": [
+"konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}"
+],
+"note": "Four commits without a pause",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "burst-4",
+"group": "fast",
+"field": "todo",
+"steps": [
+"konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}"
+],
+"note": "Four commits without a pause",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "burst-5",
+"group": "fast",
+"field": "todo",
+"steps": [
+"konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}"
+],
+"note": "Four commits without a pause",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "burst-6",
+"group": "fast",
+"field": "todo",
+"steps": [
+"konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}"
+],
+"note": "Four commits without a pause",
+"delay": 0,
+"shot": [],
+"text": null
+},
+{
+"id": "word-001",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"nihon",
+"_",
+"{ENTER}"
+],
+"note": "nihon",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-002",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"toukyou",
+"_",
+"{ENTER}"
+],
+"note": "toukyou",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-003",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"oosaka",
+"_",
+"{ENTER}"
+],
+"note": "oosaka",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-004",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kyouto",
+"_",
+"{ENTER}"
+],
+"note": "kyouto",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-005",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"gakkou",
+"_",
+"{ENTER}"
+],
+"note": "gakkou",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-006",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"daigaku",
+"_",
+"{ENTER}"
+],
+"note": "daigaku",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-007",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"sensei",
+"_",
+"{ENTER}"
+],
+"note": "sensei",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-008",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"gakusei",
+"_",
+"{ENTER}"
+],
+"note": "gakusei",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-009",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kaisha",
+"_",
+"{ENTER}"
+],
+"note": "kaisha",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-010",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"shigoto",
+"_",
+"{ENTER}"
+],
+"note": "shigoto",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-011",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"denwa",
+"_",
+"{ENTER}"
+],
+"note": "denwa",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-012",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"denki",
+"_",
+"{ENTER}"
+],
+"note": "denki",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-013",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"densha",
+"_",
+"{ENTER}"
+],
+"note": "densha",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-014",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kuruma",
+"_",
+"{ENTER}"
+],
+"note": "kuruma",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-015",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"jitensha",
+"_",
+"{ENTER}"
+],
+"note": "jitensha",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-016",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"hikouki",
+"_",
+"{ENTER}"
+],
+"note": "hikouki",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-017",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"eki",
+"_",
+"{ENTER}"
+],
+"note": "eki",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-018",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"byouin",
+"_",
+"{ENTER}"
+],
+"note": "byouin",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-019",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ginkou",
+"_",
+"{ENTER}"
+],
+"note": "ginkou",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-020",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"yuubinkyoku",
+"_",
+"{ENTER}"
+],
+"note": "yuubinkyoku",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-021",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"toshokan",
+"_",
+"{ENTER}"
+],
+"note": "toshokan",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-022",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kouen",
+"_",
+"{ENTER}"
+],
+"note": "kouen",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-023",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"resutoran",
+"_",
+"{ENTER}"
+],
+"note": "resutoran",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-024",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ryouri",
+"_",
+"{ENTER}"
+],
+"note": "ryouri",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-025",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"asagohan",
+"_",
+"{ENTER}"
+],
+"note": "asagohan",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-026",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"hirugohan",
+"_",
+"{ENTER}"
+],
+"note": "hirugohan",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-027",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"bangohan",
+"_",
+"{ENTER}"
+],
+"note": "bangohan",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-028",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"mizu",
+"_",
+"{ENTER}"
+],
+"note": "mizu",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-029",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ocha",
+"_",
+"{ENTER}"
+],
+"note": "ocha",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-030",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ko-hi-",
+"_",
+"{ENTER}"
+],
+"note": "ko-hi-",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-031",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"gyuunyuu",
+"_",
+"{ENTER}"
+],
+"note": "gyuunyuu",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-032",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"tamago",
+"_",
+"{ENTER}"
+],
+"note": "tamago",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-033",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"yasai",
+"_",
+"{ENTER}"
+],
+"note": "yasai",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-034",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kudamono",
+"_",
+"{ENTER}"
+],
+"note": "kudamono",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-035",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"sakana",
+"_",
+"{ENTER}"
+],
+"note": "sakana",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-036",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"niku",
+"_",
+"{ENTER}"
+],
+"note": "niku",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-037",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kazoku",
+"_",
+"{ENTER}"
+],
+"note": "kazoku",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-038",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"chichi",
+"_",
+"{ENTER}"
+],
+"note": "chichi",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-039",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"haha",
+"_",
+"{ENTER}"
+],
+"note": "haha",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-040",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ani",
+"_",
+"{ENTER}"
+],
+"note": "ani",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-041",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ane",
+"_",
+"{ENTER}"
+],
+"note": "ane",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-042",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"otouto",
+"_",
+"{ENTER}"
+],
+"note": "otouto",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-043",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"imouto",
+"_",
+"{ENTER}"
+],
+"note": "imouto",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-044",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"tomodachi",
+"_",
+"{ENTER}"
+],
+"note": "tomodachi",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-045",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kodomo",
+"_",
+"{ENTER}"
+],
+"note": "kodomo",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-046",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"otona",
+"_",
+"{ENTER}"
+],
+"note": "otona",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-047",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"namae",
+"_",
+"{ENTER}"
+],
+"note": "namae",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-048",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"jikan",
+"_",
+"{ENTER}"
+],
+"note": "jikan",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-049",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kyou",
+"_",
+"{ENTER}"
+],
+"note": "kyou",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-050",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ashita",
+"_",
+"{ENTER}"
+],
+"note": "ashita",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-051",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kinou",
+"_",
+"{ENTER}"
+],
+"note": "kinou",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-052",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"raishuu",
+"_",
+"{ENTER}"
+],
+"note": "raishuu",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-053",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"sengetsu",
+"_",
+"{ENTER}"
+],
+"note": "sengetsu",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-054",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kotoshi",
+"_",
+"{ENTER}"
+],
+"note": "kotoshi",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-055",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"haru",
+"_",
+"{ENTER}"
+],
+"note": "haru",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-056",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"natsu",
+"_",
+"{ENTER}"
+],
+"note": "natsu",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-057",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"aki",
+"_",
+"{ENTER}"
+],
+"note": "aki",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-058",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"fuyu",
+"_",
+"{ENTER}"
+],
+"note": "fuyu",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-059",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"tenki",
+"_",
+"{ENTER}"
+],
+"note": "tenki",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-060",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ame",
+"_",
+"{ENTER}"
+],
+"note": "ame",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-061",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"yuki",
+"_",
+"{ENTER}"
+],
+"note": "yuki",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-062",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kaze",
+"_",
+"{ENTER}"
+],
+"note": "kaze",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-063",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"yama",
+"_",
+"{ENTER}"
+],
+"note": "yama",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-064",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kawa",
+"_",
+"{ENTER}"
+],
+"note": "kawa",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-065",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"umi",
+"_",
+"{ENTER}"
+],
+"note": "umi",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-066",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"sora",
+"_",
+"{ENTER}"
+],
+"note": "sora",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-067",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"hana",
+"_",
+"{ENTER}"
+],
+"note": "hana",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-068",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ki",
+"_",
+"{ENTER}"
+],
+"note": "ki",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-069",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"inu",
+"_",
+"{ENTER}"
+],
+"note": "inu",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-070",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"neko",
+"_",
+"{ENTER}"
+],
+"note": "neko",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-071",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"tori",
+"_",
+"{ENTER}"
+],
+"note": "tori",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-072",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"atarashii",
+"_",
+"{ENTER}"
+],
+"note": "atarashii",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-073",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"furui",
+"_",
+"{ENTER}"
+],
+"note": "furui",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-074",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ookii",
+"_",
+"{ENTER}"
+],
+"note": "ookii",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-075",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"chiisai",
+"_",
+"{ENTER}"
+],
+"note": "chiisai",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-076",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"takai",
+"_",
+"{ENTER}"
+],
+"note": "takai",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-077",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"yasui",
+"_",
+"{ENTER}"
+],
+"note": "yasui",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-078",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"hayai",
+"_",
+"{ENTER}"
+],
+"note": "hayai",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-079",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"osoi",
+"_",
+"{ENTER}"
+],
+"note": "osoi",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-080",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"atsui",
+"_",
+"{ENTER}"
+],
+"note": "atsui",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-081",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"samui",
+"_",
+"{ENTER}"
+],
+"note": "samui",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-082",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"omoshiroi",
+"_",
+"{ENTER}"
+],
+"note": "omoshiroi",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-083",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"tanoshii",
+"_",
+"{ENTER}"
+],
+"note": "tanoshii",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-084",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"muzukashii",
+"_",
+"{ENTER}"
+],
+"note": "muzukashii",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-085",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kantan",
+"_",
+"{ENTER}"
+],
+"note": "kantan",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-086",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"benri",
+"_",
+"{ENTER}"
+],
+"note": "benri",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-087",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"taisetsu",
+"_",
+"{ENTER}"
+],
+"note": "taisetsu",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-088",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"taberu",
+"_",
+"{ENTER}"
+],
+"note": "taberu",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-089",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"nomu",
+"_",
+"{ENTER}"
+],
+"note": "nomu",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-090",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"iku",
+"_",
+"{ENTER}"
+],
+"note": "iku",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-091",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kuru",
+"_",
+"{ENTER}"
+],
+"note": "kuru",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-092",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kaeru",
+"_",
+"{ENTER}"
+],
+"note": "kaeru",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-093",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"miru",
+"_",
+"{ENTER}"
+],
+"note": "miru",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-094",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kiku",
+"_",
+"{ENTER}"
+],
+"note": "kiku",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-095",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"hanasu",
+"_",
+"{ENTER}"
+],
+"note": "hanasu",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-096",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"yomu",
+"_",
+"{ENTER}"
+],
+"note": "yomu",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-097",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kaku",
+"_",
+"{ENTER}"
+],
+"note": "kaku",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-098",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kau",
+"_",
+"{ENTER}"
+],
+"note": "kau",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-099",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"uru",
+"_",
+"{ENTER}"
+],
+"note": "uru",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-100",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"tsukuru",
+"_",
+"{ENTER}"
+],
+"note": "tsukuru",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-101",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"tsukau",
+"_",
+"{ENTER}"
+],
+"note": "tsukau",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-102",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"oboeru",
+"_",
+"{ENTER}"
+],
+"note": "oboeru",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-103",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"wasureru",
+"_",
+"{ENTER}"
+],
+"note": "wasureru",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-104",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"hajimeru",
+"_",
+"{ENTER}"
+],
+"note": "hajimeru",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-105",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"owaru",
+"_",
+"{ENTER}"
+],
+"note": "owaru",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-106",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"arigatou",
+"_",
+"{ENTER}"
+],
+"note": "arigatou",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-107",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"sumimasen",
+"_",
+"{ENTER}"
+],
+"note": "sumimasen",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-108",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"onegai",
+"_",
+"{ENTER}"
+],
+"note": "onegai",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-109",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"mondai",
+"_",
+"{ENTER}"
+],
+"note": "mondai",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-110",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kotae",
+"_",
+"{ENTER}"
+],
+"note": "kotae",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-111",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"shitsumon",
+"_",
+"{ENTER}"
+],
+"note": "shitsumon",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-112",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"imi",
+"_",
+"{ENTER}"
+],
+"note": "imi",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-113",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kotoba",
+"_",
+"{ENTER}"
+],
+"note": "kotoba",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-114",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"bunka",
+"_",
+"{ENTER}"
+],
+"note": "bunka",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-115",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"rekishi",
+"_",
+"{ENTER}"
+],
+"note": "rekishi",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-116",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"keizai",
+"_",
+"{ENTER}"
+],
+"note": "keizai",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-117",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"seiji",
+"_",
+"{ENTER}"
+],
+"note": "seiji",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-118",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"shakai",
+"_",
+"{ENTER}"
+],
+"note": "shakai",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-119",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"kagaku",
+"_",
+"{ENTER}"
+],
+"note": "kagaku",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-120",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ongaku",
+"_",
+"{ENTER}"
+],
+"note": "ongaku",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-121",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"eiga",
+"_",
+"{ENTER}"
+],
+"note": "eiga",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-122",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"shashin",
+"_",
+"{ENTER}"
+],
+"note": "shashin",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-123",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"ryokou",
+"_",
+"{ENTER}"
+],
+"note": "ryokou",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-124",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"konpyu-ta-",
+"_",
+"{ENTER}"
+],
+"note": "konpyu-ta-",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-125",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"inta-netto",
+"_",
+"{ENTER}"
+],
+"note": "inta-netto",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-126",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"me-ru",
+"_",
+"{ENTER}"
+],
+"note": "me-ru",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-127",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"so-sharu",
+"_",
+"{ENTER}"
+],
+"note": "so-sharu",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-128",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"patti-",
+"_",
+"{ENTER}"
+],
+"note": "patti-",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-129",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"vaiorin",
+"_",
+"{ENTER}"
+],
+"note": "vaiorin",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-130",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"wisuki-",
+"_",
+"{ENTER}"
+],
+"note": "wisuki-",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-131",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"fakkusu",
+"_",
+"{ENTER}"
+],
+"note": "fakkusu",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-132",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"zasshi",
+"_",
+"{ENTER}"
+],
+"note": "zasshi",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "word-133",
+"group": "phrases",
+"field": "todo",
+"steps": [
+"hon",
+"_",
+"{ENTER}"
+],
+"note": "hon",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "kana-01",
+"group": "kana",
+"field": "todo",
+"steps": [
+"aiueokakikukeko",
+"{ENTER}"
+],
+"note": "a i u e o ka ki ku ke ko",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "kana-02",
+"group": "kana",
+"field": "todo",
+"steps": [
+"sasisusesotatituteto",
+"{ENTER}"
+],
+"note": "sa si su se so ta ti tu te to",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "kana-03",
+"group": "kana",
+"field": "todo",
+"steps": [
+"naninunenohahihuheho",
+"{ENTER}"
+],
+"note": "na ni nu ne no ha hi hu he ho",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "kana-04",
+"group": "kana",
+"field": "todo",
+"steps": [
+"mamimumemoyayuyorari",
+"{ENTER}"
+],
+"note": "ma mi mu me mo ya yu yo ra ri",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "kana-05",
+"group": "kana",
+"field": "todo",
+"steps": [
+"rurerowawogagigugego",
+"{ENTER}"
+],
+"note": "ru re ro wa wo ga gi gu ge go",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "kana-06",
+"group": "kana",
+"field": "todo",
+"steps": [
+"zazizuzezodadidudedo",
+"{ENTER}"
+],
+"note": "za zi zu ze zo da di du de do",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "kana-07",
+"group": "kana",
+"field": "todo",
+"steps": [
+"babibubebopapipupepo",
+"{ENTER}"
+],
+"note": "ba bi bu be bo pa pi pu pe po",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "kana-08",
+"group": "kana",
+"field": "todo",
+"steps": [
+"nnkyakyukyoshashushochachucho",
+"{ENTER}"
+],
+"note": "nn kya kyu kyo sha shu sho cha chu cho",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "kana-09",
+"group": "kana",
+"field": "todo",
+"steps": [
+"nyanyunyohyahyuhyomyamyumyorya",
+"{ENTER}"
+],
+"note": "nya nyu nyo hya hyu hyo mya myu myo rya",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "kana-10",
+"group": "kana",
+"field": "todo",
+"steps": [
+"ryuryogyagyugyojajujobyabyu",
+"{ENTER}"
+],
+"note": "ryu ryo gya gyu gyo ja ju jo bya byu",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "kana-11",
+"group": "kana",
+"field": "todo",
+"steps": [
+"byopyapyupyottakkassappafafi",
+"{ENTER}"
+],
+"note": "byo pya pyu pyo tta kka ssa ppa fa fi",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "kana-12",
+"group": "kana",
+"field": "todo",
+"steps": [
+"fefovavivuvevotiditu",
+"{ENTER}"
+],
+"note": "fe fo va vi vu ve vo ti di tu",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "kana-13",
+"group": "kana",
+"field": "todo",
+"steps": [
+"dushechejetsawiwexaxixu",
+"{ENTER}"
+],
+"note": "du she che je tsa wi we xa xi xu",
+"delay": 6,
+"shot": [],
+"text": null
+},
+{
+"id": "kana-14",
+"group": "kana",
+"field": "todo",
+"steps": [
+"xexoxyaxyuxyoxtuka-ki-",
+"{ENTER}"
+],
+"note": "xe xo xya xyu xyo xtu ka- ki-",
+"delay": 6,
+"shot": [],
+"text": null
+}
+]

@@ -1,0 +1,62 @@
+# Types Zhuyin and Japanese into the released Smooth on a throwaway Windows machine. Not meant for upstream.
+name: typing-test
+on:
+  push:
+    branches: [typing-test]
+permissions:
+  contents: read
+concurrency:
+  group: typing-test
+  cancel-in-progress: true
+jobs:
+  type:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { lang: zh, tag: zh-TW, tip: '0404:{B115690A-EA02-48D5-A231-E3578D2FDF80}{B2F9C502-1742-11D4-9790-0080C882687E}' }
+          - { lang: ja, tag: ja-JP, tip: '0411:{03B5835F-F03C-411B-9CE2-AA23E1171E36}{A76C93D9-5523-4E90-AAFA-4DB112F9AC76}' }
+    runs-on: windows-2025
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: powershell
+    steps:
+      - uses: actions/checkout@v4
+      - name: The machine
+        run: |
+          (Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion') | Format-List ProductName, CurrentBuildNumber, UBR
+          "session: $((Get-Process -Id $PID).SessionId), interactive: $([Environment]::UserInteractive)"
+          Get-Process explorer, ctfmon, TextInputHost, dwm -ErrorAction SilentlyContinue | Format-Table Name, Id, SessionId
+          Get-CimInstance Win32_VideoController | Format-Table Name, CurrentHorizontalResolution, CurrentVerticalResolution
+      - name: Add the input method
+        run: |
+          Get-WindowsCapability -Online -Name 'Language.Basic~~~${{ matrix.tag }}*' | Add-WindowsCapability -Online | Format-List
+          $l = New-WinUserLanguageList '${{ matrix.tag }}'
+          $l[0].InputMethodTips.Clear()
+          $l[0].InputMethodTips.Add('${{ matrix.tip }}')
+          $l.Add('en-US')
+          Set-WinUserLanguageList $l -Force
+          Set-WinDefaultInputMethodOverride -InputTip '${{ matrix.tip }}'
+          if (-not (Get-Process ctfmon -ErrorAction SilentlyContinue)) { Start-Process ctfmon.exe }
+          Start-Sleep 5
+          Get-WinUserLanguageList | Format-List LanguageTag, InputMethodTips
+          Get-Process ctfmon, TextInputHost -ErrorAction SilentlyContinue | Format-Table Name, Id, SessionId
+      - name: Type
+        run: |
+          powershell -NoProfile -ExecutionPolicy Bypass -File tests\typing\zhuyin-test.ps1 -Language ${{ matrix.lang }} -Quick -Out "$env:RUNNER_TEMP\results"
+          Get-Content -Encoding UTF8 "$env:RUNNER_TEMP\results\report.md"
+      - name: Picture of the screen
+        if: always()
+        run: |
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          $r = [System.Windows.Forms.SystemInformation]::VirtualScreen
+          $b = New-Object System.Drawing.Bitmap $r.Width, $r.Height
+          [System.Drawing.Graphics]::FromImage($b).CopyFromScreen(0, 0, 0, 0, $b.Size)
+          New-Item -ItemType Directory -Force "$env:RUNNER_TEMP\results" | Out-Null
+          $b.Save("$env:RUNNER_TEMP\results\screen.png")
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-${{ matrix.lang }}
+          path: ${{ runner.temp }}/results
