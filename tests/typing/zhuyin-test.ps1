@@ -23,7 +23,7 @@ $VERSION = 'v0.6.0'
 $LANG = @{
     zh = @{ Id = 0x0404; Mode = 1; Mask = 1; Cases = 'cases.json'; Name = 'Zhuyin'; Keyboard = 'Chinese (Traditional, Taiwan)'; Try = 'su3cl3'; Gives = [string]::new([char[]](0x4f60, 0x597d)); Method = 'Microsoft Bopomofo with the standard keyboard layout' }
     # Hiragana typed in Latin letters: native, full shape, roman.
-    ja = @{ Id = 0x0411; Mode = 25; Mask = 27; Cases = 'cases-ja.json'; Name = 'Japanese'; Keyboard = 'Japanese'; Try = 'konnichiha'; Gives = [string]::new([char[]](0x3053, 0x3093, 0x306b, 0x3061, 0x306f)); Method = 'Microsoft IME with romaji input' }
+    ja = @{ Id = 0x0411; Mode = 25; Mask = 27; Cases = 'cases-ja.json'; Name = 'Japanese'; Keyboard = 'Japanese'; Try = 'konnnichiha'; Gives = [string]::new([char[]](0x3053, 0x3093, 0x306b, 0x3061, 0x306f)); Method = 'Microsoft IME with romaji input' }
 }[$Language]
 $SHA256 = 'bf679294d0c67624f6a3b18cb7696f0d0abe8dab573194613a09f0adfe42cfc8'
 
@@ -317,8 +317,13 @@ function Get-Reference {
 function Reset-Reference {
     if ([Zt]::ForegroundPid() -ne $script:ref.Id) { [Zt]::Front($script:refWindow) }
     if (-not (Wait-For { [Zt]::ForegroundPid() -eq $script:ref.Id } 2000)) { throw [Stop]::new('The reference window did not come to the front.') }
-    [Zt]::Post($script:refWindow, 0x8001)
-    if (-not (Wait-For { $x = Get-Reference; $x.Text -eq '' -and $x.Composing -eq '' } 1500)) { throw [Stop]::new('The reference field did not become empty.') }
+    for ($i = 0; $i -lt 4; $i++) {
+        # Esc first: cancelling through Windows can leave the text of some input methods behind.
+        if ((Get-Reference).Composing) { Send-Keys '{ESC}' 20 $script:ref; Start-Sleep -Milliseconds 80 }
+        [Zt]::Post($script:refWindow, 0x8001)
+        if (Wait-For { $x = Get-Reference; $x.Text -eq '' -and $x.Composing -eq '' } 600) { break }
+    }
+    if ($i -eq 4) { $x = Get-Reference; throw [Stop]::new("The reference field did not become empty: '$($x.Text)', composing '$($x.Composing)'.") }
     Set-InputMethod $script:refWindow
 }
 

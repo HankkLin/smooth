@@ -4,7 +4,7 @@
 "group": "compose",
 "field": "todo",
 "steps": [
-"konnichiha",
+"konnnichiha",
 "{ENTER}"
 ],
 "note": "Enter commits kana and must not also submit the to-do",
@@ -116,7 +116,7 @@
 "group": "compose",
 "field": "todo",
 "steps": [
-"konnichiha",
+"konnnichiha",
 "{ESC}",
 "{ESC}"
 ],
@@ -130,7 +130,7 @@
 "group": "compose",
 "field": "todo",
 "steps": [
-"konnichiha",
+"konnnichiha",
 "{ENTER}",
 "kanji",
 "{ESC}",
@@ -177,7 +177,7 @@
 "group": "compose",
 "field": "todo",
 "steps": [
-"konnichiha",
+"konnnichiha",
 "{ENTER}",
 "{BACK}"
 ],
@@ -191,7 +191,7 @@
 "group": "compose",
 "field": "todo",
 "steps": [
-"konnichiha",
+"konnnichiha",
 "{LEFT}{LEFT}",
 "ka",
 "{ENTER}"
@@ -208,7 +208,7 @@
 "group": "compose",
 "field": "todo",
 "steps": [
-"konnichiha",
+"konnnichiha",
 "{HOME}",
 "a",
 "{END}",
@@ -226,7 +226,7 @@
 "group": "compose",
 "field": "todo",
 "steps": [
-"konnichiha",
+"konnnichiha",
 "{HOME}{DEL}",
 "{ENTER}"
 ],
@@ -350,7 +350,7 @@
 "tesuto",
 "{ENTER}",
 "{LEFT}",
-"konnichiha",
+"konnnichiha",
 "{ENTER}"
 ],
 "note": "Compose in the middle of committed text",
@@ -385,7 +385,7 @@
 "tesuto",
 "{ENTER}",
 "{S-HOME}",
-"konnichiha",
+"konnnichiha",
 "{ENTER}"
 ],
 "note": "Composing replaces the selection",
@@ -417,7 +417,7 @@
 "kanji",
 "_",
 "{ENTER}",
-"konnichiha",
+"konnnichiha",
 "{ENTER}"
 ],
 "note": "Two commits in a row",
@@ -430,9 +430,9 @@
 "group": "compose",
 "field": "todo",
 "steps": [
-"konnichiha",
+"konnnichiha",
 "{REOPEN}",
-"konnichiha",
+"konnnichiha",
 "{ENTER}"
 ],
 "note": "Close the panel in the middle of a composition",
@@ -445,12 +445,12 @@
 "group": "switch",
 "field": "todo",
 "steps": [
-"konnichiha",
+"konnnichiha",
 "{ENTER}",
 "{IMEOFF}",
 "abc",
 "{IMEON}",
-"konnichiha",
+"konnnichiha",
 "{ENTER}"
 ],
 "note": "Input method off and on again",
@@ -533,7 +533,7 @@
 "group": "fields",
 "field": "search",
 "steps": [
-"konnichiha",
+"konnnichiha",
 "{ESC}",
 "{ESC}"
 ],
@@ -547,7 +547,7 @@
 "group": "fields",
 "field": "search",
 "steps": [
-"konnichiha",
+"konnnichiha",
 "{BACK}",
 "{ENTER}"
 ],
@@ -577,7 +577,7 @@
 "group": "fields",
 "field": "agenda",
 "steps": [
-"konnichiha",
+"konnnichiha",
 "{ESC}",
 "{ESC}"
 ],
@@ -591,7 +591,7 @@
 "group": "fields",
 "field": "agenda",
 "steps": [
-"konnichiha",
+"konnnichiha",
 "{BACK}",
 "{ENTER}"
 ],
@@ -841,7 +841,7 @@
 "group": "fast",
 "field": "todo",
 "steps": [
-"konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}"
+"konnnichiha{ENTER}konnnichiha{ENTER}konnnichiha{ENTER}konnnichiha{ENTER}"
 ],
 "note": "Four commits without a pause",
 "delay": 0,
@@ -853,7 +853,7 @@
 "group": "fast",
 "field": "todo",
 "steps": [
-"konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}"
+"konnnichiha{ENTER}konnnichiha{ENTER}konnnichiha{ENTER}konnnichiha{ENTER}"
 ],
 "note": "Four commits without a pause",
 "delay": 0,
@@ -865,7 +865,7 @@
 "group": "fast",
 "field": "todo",
 "steps": [
-"konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}"
+"konnnichiha{ENTER}konnnichiha{ENTER}konnnichiha{ENTER}konnnichiha{ENTER}"
 ],
 "note": "Four commits without a pause",
 "delay": 0,
@@ -877,7 +877,7 @@
 "group": "fast",
 "field": "todo",
 "steps": [
-"konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}"
+"konnnichiha{ENTER}konnnichiha{ENTER}konnnichiha{ENTER}konnnichiha{ENTER}"
 ],
 "note": "Four commits without a pause",
 "delay": 0,
@@ -889,7 +889,7 @@
 "group": "fast",
 "field": "todo",
 "steps": [
-"konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}"
+"konnnichiha{ENTER}konnnichiha{ENTER}konnnichiha{ENTER}konnnichiha{ENTER}"
 ],
 "note": "Four commits without a pause",
 "delay": 0,
@@ -901,7 +901,7 @@
 "group": "fast",
 "field": "todo",
 "steps": [
-"konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}konnichiha{ENTER}"
+"konnnichiha{ENTER}konnnichiha{ENTER}konnnichiha{ENTER}konnnichiha{ENTER}"
 ],
 "note": "Four commits without a pause",
 "delay": 0,

@@ -1,5 +1,5 @@
 import json,sys
-C=[]; E='{ENTER}'; H='konnichiha'
+C=[]; E='{ENTER}'; H='konnnichiha'
 def add(g,id,steps,note,field='todo',delay=12,shot=()):
     C.append(dict(id=id,group=g,field=field,steps=steps,note=note,delay=delay,shot=list(shot),text=None))
 a=lambda *x,**k: add('compose',*x,**k)
